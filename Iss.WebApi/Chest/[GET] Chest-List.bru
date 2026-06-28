@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Chest/List
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/Chest/List
+  body: none
+  auth: inherit
+}
+
+params:query {
+  chestFilterDto: sample-chestFilterDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

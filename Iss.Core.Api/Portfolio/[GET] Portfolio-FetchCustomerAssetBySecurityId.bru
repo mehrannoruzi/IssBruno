@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Portfolio/FetchCustomerAssetBySecurityId
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Portfolio/FetchCustomerAssetBySecurityId
+  body: none
+  auth: inherit
+}
+
+params:query {
+  model: sample-model
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

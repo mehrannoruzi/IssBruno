@@ -1,0 +1,20 @@
+meta {
+  name: [GET] MDP/FetchInstrumentList
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/MDP/FetchInstrumentList
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

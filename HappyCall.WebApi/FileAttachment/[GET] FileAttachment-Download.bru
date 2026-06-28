@@ -1,0 +1,24 @@
+meta {
+  name: [GET] FileAttachment/Download
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/FileAttachment/Download
+  body: none
+  auth: inherit
+}
+
+params:query {
+  fileAttachmentId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

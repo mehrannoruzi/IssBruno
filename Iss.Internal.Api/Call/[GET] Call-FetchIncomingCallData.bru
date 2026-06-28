@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Call/FetchIncomingCallData
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/Call/FetchIncomingCallData
+  body: none
+  auth: inherit
+}
+
+params:query {
+  externalServiceModel: sample-externalServiceModel
+  fetchIncomingCallDto: sample-fetchIncomingCallDto
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

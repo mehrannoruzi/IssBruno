@@ -1,0 +1,20 @@
+meta {
+  name: [GET] CustomerManagement/BranchList
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/CustomerManagement/BranchList
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

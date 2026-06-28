@@ -1,0 +1,25 @@
+meta {
+  name: [GET] BackOffice/DecisionSummaryForOption
+  type: http
+  seq: 10
+}
+
+get {
+  url: {{baseUrl}}/BackOffice/DecisionSummaryForOption
+  body: none
+  auth: inherit
+}
+
+params:query {
+  getDecisionSummaryRequestDto: sample-getDecisionSummaryRequestDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

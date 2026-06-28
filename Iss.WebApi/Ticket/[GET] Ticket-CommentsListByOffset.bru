@@ -1,0 +1,27 @@
+meta {
+  name: [GET] Ticket/CommentsListByOffset
+  type: http
+  seq: 12
+}
+
+get {
+  url: {{baseUrl}}/Ticket/CommentsListByOffset
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ticketId: 1
+  sessionId: 1
+  offset: 1
+  limit: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

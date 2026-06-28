@@ -1,0 +1,24 @@
+meta {
+  name: [GET] UserAdministration/ShortList
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/UserAdministration/ShortList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  searchParam: sample-searchParam
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

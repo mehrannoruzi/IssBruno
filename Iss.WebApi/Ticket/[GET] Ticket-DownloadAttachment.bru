@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ticket/DownloadAttachment
+  type: http
+  seq: 16
+}
+
+get {
+  url: {{baseUrl}}/Ticket/DownloadAttachment
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  ticketAttachmentId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

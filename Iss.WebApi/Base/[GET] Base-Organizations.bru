@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Base/Organizations
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/Base/Organizations
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

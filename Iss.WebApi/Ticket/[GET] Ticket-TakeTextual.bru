@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ticket/TakeTextual
+  type: http
+  seq: 31
+}
+
+get {
+  url: {{baseUrl}}/Ticket/TakeTextual
+  body: none
+  auth: inherit
+}
+
+params:query {
+  externalServiceId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

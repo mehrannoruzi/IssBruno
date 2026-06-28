@@ -1,0 +1,26 @@
+meta {
+  name: [GET] Ai/BlockList
+  type: http
+  seq: 9
+}
+
+get {
+  url: {{baseUrl}}/Ai/BlockList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  fromDate: sample-fromDate
+  toDate: sample-toDate
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

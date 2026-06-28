@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ai/AppliedGainSocietyInfo
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Ai/AppliedGainSocietyInfo
+  body: none
+  auth: inherit
+}
+
+params:query {
+  model: sample-model
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

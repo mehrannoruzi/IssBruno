@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ai/ReceivedProfitInfo
+  type: http
+  seq: 49
+}
+
+get {
+  url: {{baseUrl}}/Ai/ReceivedProfitInfo
+  body: none
+  auth: inherit
+}
+
+params:query {
+  model: sample-model
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

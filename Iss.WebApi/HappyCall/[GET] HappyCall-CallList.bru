@@ -1,0 +1,25 @@
+meta {
+  name: [GET] HappyCall/CallList
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/HappyCall/CallList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  listDto: sample-listDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

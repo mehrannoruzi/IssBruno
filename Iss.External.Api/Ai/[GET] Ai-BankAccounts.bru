@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ai/BankAccounts
+  type: http
+  seq: 8
+}
+
+get {
+  url: {{baseUrl}}/Ai/BankAccounts
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

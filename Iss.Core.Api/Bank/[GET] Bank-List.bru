@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Bank/List
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/Bank/List
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

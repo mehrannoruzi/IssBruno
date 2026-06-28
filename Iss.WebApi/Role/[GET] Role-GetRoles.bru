@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Role/GetRoles
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/Role/GetRoles
+  body: none
+  auth: inherit
+}
+
+params:query {
+  roleSearchFilter: sample-roleSearchFilter
+  takeAmount: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Qc/AvgOPAReport
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Qc/AvgOPAReport
+  body: none
+  auth: inherit
+}
+
+params:query {
+  filters: sample-filters
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

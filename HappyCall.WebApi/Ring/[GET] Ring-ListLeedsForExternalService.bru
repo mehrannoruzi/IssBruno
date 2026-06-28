@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Ring/ListLeedsForExternalService
+  type: http
+  seq: 13
+}
+
+get {
+  url: {{baseUrl}}/Ring/ListLeedsForExternalService
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

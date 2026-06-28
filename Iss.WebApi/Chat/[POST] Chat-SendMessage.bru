@@ -1,0 +1,26 @@
+meta {
+  name: [POST] Chat/SendMessage
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{baseUrl}}/Chat/SendMessage
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

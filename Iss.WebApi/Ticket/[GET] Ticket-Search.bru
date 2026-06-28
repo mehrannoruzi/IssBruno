@@ -1,0 +1,26 @@
+meta {
+  name: [GET] Ticket/Search
+  type: http
+  seq: 26
+}
+
+get {
+  url: {{baseUrl}}/Ticket/Search
+  body: none
+  auth: inherit
+}
+
+params:query {
+  all: True
+  searchTicketDto: sample-searchTicketDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

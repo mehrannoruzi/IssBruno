@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Authorization/Login
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Authorization/~/login
+  body: none
+  auth: inherit
+}
+
+params:query {
+  returnUrl: sample-returnUrl
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

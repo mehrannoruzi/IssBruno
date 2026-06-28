@@ -1,0 +1,24 @@
+meta {
+  name: [GET] SystemRequest/SystemRequest
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/SystemRequest/{systemRequestId}
+  body: none
+  auth: inherit
+}
+
+params:path {
+  systemRequestId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

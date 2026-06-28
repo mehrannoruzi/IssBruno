@@ -1,0 +1,24 @@
+meta {
+  name: [GET] ATS/FetchFollowUpList
+  type: http
+  seq: 20
+}
+
+get {
+  url: {{baseUrl}}/ATS/FetchFollowUpList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

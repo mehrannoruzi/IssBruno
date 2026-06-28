@@ -1,0 +1,27 @@
+meta {
+  name: [GET] Ats/TransactionsWithAggregation
+  type: http
+  seq: 28
+}
+
+get {
+  url: {{baseUrl}}/Ats/TransactionsWithAggregation
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  ccmsCode: 1
+  fromDate: sample-fromDate
+  toDate: sample-toDate
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

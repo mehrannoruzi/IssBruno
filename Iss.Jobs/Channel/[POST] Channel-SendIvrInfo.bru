@@ -1,0 +1,29 @@
+meta {
+  name: [POST] Channel/SendIvrInfo
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/Channel/SendIvrInfo
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "UserId":  "11111111-1111-1111-1111-111111111111",
+      "Item":  {
+                   "id":  1
+               }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

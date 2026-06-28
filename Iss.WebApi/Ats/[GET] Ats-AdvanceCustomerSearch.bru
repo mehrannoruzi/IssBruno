@@ -1,0 +1,27 @@
+meta {
+  name: [GET] Ats/AdvanceCustomerSearch
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Ats/AdvanceCustomerSearch
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  firstName: sample-firstName
+  lastName: sample-lastName
+  bourseCode: sample-bourseCode
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

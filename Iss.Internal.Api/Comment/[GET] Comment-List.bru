@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Comment/List
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/Comment/List
+  body: none
+  auth: inherit
+}
+
+params:query {
+  filters: sample-filters
+  paging: sample-paging
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

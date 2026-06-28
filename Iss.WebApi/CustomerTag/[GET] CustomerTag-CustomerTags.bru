@@ -1,0 +1,25 @@
+meta {
+  name: [GET] CustomerTag/CustomerTags
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/CustomerTag/CustomerTags
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  customerId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

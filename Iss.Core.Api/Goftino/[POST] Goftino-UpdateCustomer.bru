@@ -1,0 +1,44 @@
+meta {
+  name: [POST] Goftino/UpdateCustomer
+  type: http
+  seq: 20
+}
+
+post {
+  url: {{baseUrl}}/Goftino/UpdateCustomer
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "Os":  "sample-Os",
+      "Tags":  {
+                   "id":  1
+               },
+      "Avatar":  "sample-Avatar",
+      "Ip":  "sample-Ip",
+      "LastVisit":  "2026-05-12T10:00:00Z",
+      "PageView":  1,
+      "IsBanned":  true,
+      "Name":  "sample-Name",
+      "GoftinoChatId":  "sample-GoftinoChatId",
+      "LastUrl":  "sample-LastUrl",
+      "Browser":  "sample-Browser",
+      "FirstVisit":  "2026-05-12T10:00:00Z",
+      "Description":  "sample-Description",
+      "Location":  "sample-Location",
+      "Email":  "sample@example.com",
+      "GoftinoCustomerId":  "sample-GoftinoCustomerId",
+      "Phone":  "09120000000"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

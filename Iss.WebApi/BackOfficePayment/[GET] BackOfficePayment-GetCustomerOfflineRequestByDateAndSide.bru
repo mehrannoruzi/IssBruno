@@ -1,0 +1,24 @@
+meta {
+  name: [GET] BackOfficePayment/GetCustomerOfflineRequestByDateAndSide
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/BackOfficePayment/GetCustomerOfflineRequestByDateAndSide
+  body: none
+  auth: inherit
+}
+
+params:query {
+  model: sample-model
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

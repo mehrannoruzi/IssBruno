@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Notification/List
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/Notification/List
+  body: none
+  auth: inherit
+}
+
+params:query {
+  mobileNumber: 09120000000
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

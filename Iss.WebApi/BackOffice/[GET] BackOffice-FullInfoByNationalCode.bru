@@ -1,0 +1,24 @@
+meta {
+  name: [GET] BackOffice/FullInfoByNationalCode
+  type: http
+  seq: 13
+}
+
+get {
+  url: {{baseUrl}}/BackOffice/FullInfoByNationalCode
+  body: none
+  auth: inherit
+}
+
+params:query {
+  nationalCode: 0012345678
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

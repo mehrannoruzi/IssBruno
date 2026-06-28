@@ -1,0 +1,24 @@
+meta {
+  name: [GET] ATS/FetchAssetList
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/ATS/FetchAssetList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

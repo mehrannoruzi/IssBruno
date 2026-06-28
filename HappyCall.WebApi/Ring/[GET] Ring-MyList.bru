@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Ring/MyList
+  type: http
+  seq: 14
+}
+
+get {
+  url: {{baseUrl}}/Ring/MyList
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

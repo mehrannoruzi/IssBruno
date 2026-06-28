@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Alert/Count
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Alert/Count
+  body: none
+  auth: inherit
+}
+
+params:query {
+  alertType: sample-alertType
+  isSeen: True
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

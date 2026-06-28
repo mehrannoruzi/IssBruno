@@ -1,0 +1,29 @@
+meta {
+  name: [POST] Goftino/SendOperatorMessage
+  type: http
+  seq: 14
+}
+
+post {
+  url: {{baseUrl}}/Goftino/SendOperatorMessage
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "Message":  "sample-Message",
+      "ReplyId":  "sample-ReplyId",
+      "GoftinoOperatorId":  "sample-GoftinoOperatorId",
+      "GoftinoChatId":  "sample-GoftinoChatId"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

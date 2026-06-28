@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Notification/FindTemplate
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Notification/FindTemplate
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ringId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

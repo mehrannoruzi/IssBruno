@@ -1,0 +1,24 @@
+meta {
+  name: [GET] QcCall/AllSurveyQuestions
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/QcCall/AllSurveyQuestions
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,26 @@
+meta {
+  name: [GET] Ats/AssetList
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/Ats/AssetList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  ccmsCode: 1
+  getAssetListModel: sample-getAssetListModel
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

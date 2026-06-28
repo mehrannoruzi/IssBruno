@@ -1,0 +1,51 @@
+meta {
+  name: [POST] Qc/ReviewOutgoing
+  type: http
+  seq: 10
+}
+
+post {
+  url: {{baseUrl}}/Qc/ReviewOutgoing
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "OperatorCode":  "sample-OperatorCode",
+      "IsAnswered":  true,
+      "HcRingName":  "sample-HcRingName",
+      "BatchEndTime":  "2026-05-12T10:00:00Z",
+      "RequestSource":  {
+                            "id":  1
+                        },
+      "CloseDate":  "2026-05-12T10:00:00Z",
+      "AnswerResultType":  {
+                               "id":  1
+                           },
+      "ClickToDialCount":  1,
+      "VoiceUniqueId":  "sample-VoiceUniqueId",
+      "AnswerDescription":  "sample-AnswerDescription",
+      "CustomerName":  "sample-CustomerName",
+      "OperatorName":  "sample-OperatorName",
+      "HcRingId":  1,
+      "AnswerDuration":  "sample-AnswerDuration",
+      "IsReviewed":  true,
+      "CustomerCcmsCode":  1,
+      "QueueNumber":  1,
+      "IsCalled":  true,
+      "ReviewerNameAndCode":  "sample-ReviewerNameAndCode",
+      "HcSessionId":  1,
+      "CustomerMobileNumber":  1001,
+      "StartDate":  "2026-05-12T10:00:00Z"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

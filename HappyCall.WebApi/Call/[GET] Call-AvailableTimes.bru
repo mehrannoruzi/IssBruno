@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Call/AvailableTimes
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Call/AvailableTimes
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

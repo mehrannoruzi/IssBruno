@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Ai/Types
+  type: http
+  seq: 61
+}
+
+get {
+  url: {{baseUrl}}/Ai/Types
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

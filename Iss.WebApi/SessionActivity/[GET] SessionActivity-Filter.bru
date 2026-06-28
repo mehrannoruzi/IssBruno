@@ -1,0 +1,24 @@
+meta {
+  name: [GET] SessionActivity/Filter
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/SessionActivity/Filter
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

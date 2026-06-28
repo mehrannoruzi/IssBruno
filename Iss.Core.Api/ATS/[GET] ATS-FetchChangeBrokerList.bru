@@ -1,0 +1,24 @@
+meta {
+  name: [GET] ATS/FetchChangeBrokerList
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/ATS/FetchChangeBrokerList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

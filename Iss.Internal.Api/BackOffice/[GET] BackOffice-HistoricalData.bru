@@ -1,0 +1,24 @@
+meta {
+  name: [GET] BackOffice/HistoricalData
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/BackOffice/HistoricalData
+  body: none
+  auth: inherit
+}
+
+params:query {
+  bankAccountHistoryId: 1001
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

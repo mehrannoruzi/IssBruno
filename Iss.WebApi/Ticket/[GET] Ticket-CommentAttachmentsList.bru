@@ -1,0 +1,26 @@
+meta {
+  name: [GET] Ticket/CommentAttachmentsList
+  type: http
+  seq: 10
+}
+
+get {
+  url: {{baseUrl}}/Ticket/CommentAttachmentsList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ticketId: 1
+  commentId: 1
+  sessionId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

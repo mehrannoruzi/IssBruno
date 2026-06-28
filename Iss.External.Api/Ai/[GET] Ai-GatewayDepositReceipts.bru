@@ -1,0 +1,27 @@
+meta {
+  name: [GET] Ai/GatewayDepositReceipts
+  type: http
+  seq: 32
+}
+
+get {
+  url: {{baseUrl}}/Ai/GatewayDepositReceipts
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  fromDate: sample-fromDate
+  toDate: sample-toDate
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

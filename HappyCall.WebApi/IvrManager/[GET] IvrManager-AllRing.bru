@@ -1,0 +1,20 @@
+meta {
+  name: [GET] IvrManager/AllRing
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/IvrManager/AllRing
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

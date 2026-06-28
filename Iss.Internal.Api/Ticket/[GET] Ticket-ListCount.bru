@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ticket/ListCount
+  type: http
+  seq: 19
+}
+
+get {
+  url: {{baseUrl}}/Ticket/ListCount
+  body: none
+  auth: inherit
+}
+
+params:query {
+  externalServiceModel: sample-externalServiceModel
+  customerTicketListDto: sample-customerTicketListDto
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

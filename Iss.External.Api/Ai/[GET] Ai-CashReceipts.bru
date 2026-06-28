@@ -1,0 +1,26 @@
+meta {
+  name: [GET] Ai/CashReceipts
+  type: http
+  seq: 12
+}
+
+get {
+  url: {{baseUrl}}/Ai/CashReceipts
+  body: none
+  auth: inherit
+}
+
+params:query {
+  dto: sample-dto
+  ccmsCode: 1
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

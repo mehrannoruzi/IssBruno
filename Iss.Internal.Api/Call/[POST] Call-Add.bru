@@ -1,0 +1,41 @@
+meta {
+  name: [POST] Call/Add
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/internalApi/Call/Add
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Token: {{token}}
+}
+
+body:json {
+  {
+    "Id": 1312,
+    "CcmsCode": 65325,
+    "MobileNumber": 9393393079,
+    "NationalCode": "0453711464",
+    "FullName": "محمد کریمی",
+    "ExtraFields": "",
+    "AvailableTimeId": 2102,
+    "from9To11": false,
+    "from11To13": false,
+    "from13To15": false,
+    "from15To17": false,
+    "from17To19": true,
+    "from19To21": false,
+    "from21To22": false,
+    "from22To23": false
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

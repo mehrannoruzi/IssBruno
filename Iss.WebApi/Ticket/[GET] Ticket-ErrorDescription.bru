@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ticket/ErrorDescription
+  type: http
+  seq: 18
+}
+
+get {
+  url: {{baseUrl}}/Ticket/ErrorDescription
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ticketId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

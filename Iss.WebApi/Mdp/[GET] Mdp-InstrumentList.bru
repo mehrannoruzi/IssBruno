@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Mdp/InstrumentList
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Mdp/InstrumentList
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

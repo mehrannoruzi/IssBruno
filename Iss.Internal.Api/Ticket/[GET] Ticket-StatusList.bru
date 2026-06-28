@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Ticket/StatusList
+  type: http
+  seq: 22
+}
+
+get {
+  url: {{baseUrl}}/Ticket/StatusList
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

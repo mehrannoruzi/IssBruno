@@ -1,0 +1,27 @@
+meta {
+  name: [GET] Portfo/ReceivedProfitInfo
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/Portfo/ReceivedProfitInfo
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  sessionId: 1
+  showAll: True
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

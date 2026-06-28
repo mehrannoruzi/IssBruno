@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Qc/OPAReport
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/Qc/OPAReport
+  body: none
+  auth: inherit
+}
+
+params:query {
+  filters: sample-filters
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

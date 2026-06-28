@@ -1,0 +1,51 @@
+meta {
+  name: [POST] MenuInRole/Add
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/MenuInRole/Add
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "Menu":  {
+                   "ChildMenus":  {
+                                      "id":  1
+                                  },
+                   "MenuInRoles":  {
+                                       "id":  1
+                                   },
+                   "Path":  "sample-Path",
+                   "ParentId":  1,
+                   "Parent":  {
+                                  "id":  1
+                              },
+                   "OrderPriority":  1,
+                   "Icon":  "sample-Icon",
+                   "MenuId":  1,
+                   "Name":  "sample-Name",
+                   "IsTitle":  true,
+                   "ShowInMenu":  true
+               },
+      "IsDefault":  true,
+      "RoleId":  1,
+      "Role":  {
+                   "id":  1
+               },
+      "MenuInRoleId":  1,
+      "MenuId":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

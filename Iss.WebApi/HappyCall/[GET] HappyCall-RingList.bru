@@ -1,0 +1,26 @@
+meta {
+  name: [GET] HappyCall/RingList
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/HappyCall/RingList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  mobileNumber: 1001
+  haveAnswerCalls: True
+  canRegisterLeed: True
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

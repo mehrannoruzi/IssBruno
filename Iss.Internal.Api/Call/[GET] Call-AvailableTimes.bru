@@ -1,0 +1,21 @@
+meta {
+  name: [GET] Call/AvailableTimes
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/internalApi/Call/AvailableTimes
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Token: {{token}}
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

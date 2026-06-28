@@ -1,0 +1,26 @@
+meta {
+  name: [POST] Ticket/AddV2
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{baseUrl}}/Ticket/AddV2
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

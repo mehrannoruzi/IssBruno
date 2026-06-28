@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ring/Find
+  type: http
+  seq: 10
+}
+
+get {
+  url: {{baseUrl}}/Ring/Find
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ringId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

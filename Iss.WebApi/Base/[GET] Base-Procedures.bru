@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Base/Procedures
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/Base/Procedures
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

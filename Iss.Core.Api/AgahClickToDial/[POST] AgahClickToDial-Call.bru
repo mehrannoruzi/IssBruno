@@ -1,0 +1,35 @@
+meta {
+  name: [POST] AgahClickToDial/Call
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/AgahClickToDial/Call
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "From":  "sample-From",
+      "OrganizationUnitType":  {
+                                   "id":  1
+                               },
+      "VoiceUniqueId":  "sample-VoiceUniqueId",
+      "MechanismType":  {
+                            "id":  1
+                        },
+      "OperatorCode":  "sample-OperatorCode",
+      "To":  "sample-To"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

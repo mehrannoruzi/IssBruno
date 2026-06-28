@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ai/ReciptRequestRejectReasons
+  type: http
+  seq: 52
+}
+
+get {
+  url: {{baseUrl}}/Ai/ReciptRequestRejectReasons
+  body: none
+  auth: inherit
+}
+
+params:query {
+  requestCode: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

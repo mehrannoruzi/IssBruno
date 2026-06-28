@@ -1,0 +1,43 @@
+meta {
+  name: [POST] Ticket/Add
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/Ticket/Add
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "externalServiceModel":  {
+                                   "ExpireTokenTime":  "2026-05-12T10:00:00Z",
+                                   "ExternalServiceId":  1,
+                                   "Name":  "sample-Name",
+                                   "TicketUrl":  "sample-TicketUrl",
+                                   "IsActive":  true,
+                                   "SessionCloseDayCount":  1
+                               },
+      "model":  {
+                    "Source":  {
+                                   "id":  1
+                               },
+                    "CcmsCode":  1,
+                    "RequestDescription":  "sample-RequestDescription",
+                    "FollowUpId":  "sample-FollowUpId",
+                    "NationalCode":  "0012345678",
+                    "RequestSubject":  "sample-RequestSubject"
+                }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

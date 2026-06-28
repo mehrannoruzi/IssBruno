@@ -1,0 +1,56 @@
+meta {
+  name: [POST] Ticket/DialToCustomer
+  type: http
+  seq: 15
+}
+
+post {
+  url: {{baseUrl}}/Ticket/DialToCustomer
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "Customer":  {
+                       "Branch":  {
+                                      "id":  1
+                                  },
+                       "CustomerTags":  {
+                                            "id":  1
+                                        },
+                       "Tickets":  {
+                                       "id":  1
+                                   },
+                       "CustomerId":  1,
+                       "Creator":  {
+                                       "id":  1
+                                   },
+                       "Surveys":  {
+                                       "id":  1
+                                   },
+                       "CustomerAbuseReports":  {
+                                                    "id":  1
+                                                },
+                       "CustomerConventions":  {
+                                                   "id":  1
+                                               },
+                       "Region":  {
+                                      "id":  1
+                                  }
+                   },
+      "MechanismType":  {
+                            "id":  1
+                        },
+      "SessionId":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

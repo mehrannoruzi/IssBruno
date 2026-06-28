@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Session/Filter
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/Session/Filter
+  body: none
+  auth: inherit
+}
+
+params:query {
+  filter: sample-filter
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,35 @@
+meta {
+  name: [POST] Reminder/Add
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/Reminder/Add
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "Text":  "sample-Text",
+      "RemindDateSh":  "sample-RemindDateSh",
+      "SessionId":  1,
+      "CustomerId":  1,
+      "IsImmediately":  true,
+      "RemindTime":  "sample-RemindTime",
+      "Priority":  {
+                       "id":  1
+                   },
+      "RingId":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ai/InquiryInfo
+  type: http
+  seq: 36
+}
+
+get {
+  url: {{baseUrl}}/Ai/InquiryInfo
+  body: none
+  auth: inherit
+}
+
+params:query {
+  model: sample-model
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

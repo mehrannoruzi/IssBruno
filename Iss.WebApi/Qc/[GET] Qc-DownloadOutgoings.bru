@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Qc/DownloadOutgoings
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/Qc/DownloadOutgoings
+  body: none
+  auth: inherit
+}
+
+params:query {
+  filters: sample-filters
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

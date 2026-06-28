@@ -1,0 +1,26 @@
+meta {
+  name: [GET] Ats/AssetTransactionAggregate
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/Ats/AssetTransactionAggregate
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  ccmsCode: 1
+  securityId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

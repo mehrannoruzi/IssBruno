@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Notification/TemplateFilter
+  type: http
+  seq: 15
+}
+
+get {
+  url: {{baseUrl}}/Notification/TemplateFilter
+  body: none
+  auth: inherit
+}
+
+params:query {
+  notificationFilter: sample-notificationFilter
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,29 @@
+meta {
+  name: [POST] Comment/Add
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/Comment/Add
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "CcmsCode":  1,
+      "Content":  "sample-Content",
+      "TicketId":  "sample-TicketId",
+      "AttachmentToken":  "11111111-1111-1111-1111-111111111111"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

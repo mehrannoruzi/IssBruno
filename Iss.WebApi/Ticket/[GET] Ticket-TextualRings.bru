@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Ticket/TextualRings
+  type: http
+  seq: 32
+}
+
+get {
+  url: {{baseUrl}}/Ticket/TextualRings
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,24 @@
+meta {
+  name: [GET] BackOffice/List
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/BackOffice/List
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1001
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

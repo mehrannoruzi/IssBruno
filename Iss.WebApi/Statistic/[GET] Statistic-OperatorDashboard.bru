@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Statistic/OperatorDashboard
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Statistic/OperatorDashboard
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

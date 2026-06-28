@@ -1,0 +1,25 @@
+meta {
+  name: [GET] AnswerCall/CustomerCalls
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/AnswerCall/CustomerCalls
+  body: none
+  auth: inherit
+}
+
+params:query {
+  searchDto: sample-searchDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

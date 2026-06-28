@@ -1,0 +1,24 @@
+meta {
+  name: [GET] BackOffice/DeletedAccountList
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/BackOffice/DeletedAccountList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1001
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

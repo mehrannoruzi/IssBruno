@@ -1,0 +1,26 @@
+meta {
+  name: [POST] Notification/ReSend
+  type: http
+  seq: 9
+}
+
+post {
+  url: {{baseUrl}}/Notification/ReSend
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

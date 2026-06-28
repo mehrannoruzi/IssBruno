@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Customer/Profile
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Customer/Profile
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

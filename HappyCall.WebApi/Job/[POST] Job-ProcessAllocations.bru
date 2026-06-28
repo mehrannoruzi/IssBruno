@@ -1,0 +1,20 @@
+meta {
+  name: [POST] Job/ProcessAllocations
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/Job/ProcessAllocations
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

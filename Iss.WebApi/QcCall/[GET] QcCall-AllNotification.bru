@@ -1,0 +1,25 @@
+meta {
+  name: [GET] QcCall/AllNotification
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/QcCall/AllNotification
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  forAuthorize: True
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

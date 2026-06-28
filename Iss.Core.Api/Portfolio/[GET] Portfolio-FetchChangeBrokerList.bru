@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Portfolio/FetchChangeBrokerList
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Portfolio/FetchChangeBrokerList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  listOption: sample-listOption
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

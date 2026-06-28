@@ -1,0 +1,20 @@
+meta {
+  name: [POST] Authentication/Login
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/Authentication/Login
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

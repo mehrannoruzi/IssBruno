@@ -1,0 +1,38 @@
+meta {
+  name: [POST] SystemRequestItem/Delete
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/SystemRequestItem/Delete
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "ManageEngineId":  1,
+      "Description":  "sample-Description",
+      "SystemRequestId":  1,
+      "SystemRequestItemId":  1,
+      "SystemRequest":  {
+                            "id":  1
+                        },
+      "IsSelected":  true,
+      "Tickets":  {
+                      "id":  1
+                  },
+      "IsActive":  true,
+      "Title":  "sample-Title"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,27 @@
+meta {
+  name: [GET] Ats/AppliedGain
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/Ats/AppliedGain
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  ccmsCode: 1
+  showAll: True
+  securityId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

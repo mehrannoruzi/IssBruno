@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ai/UnassignedAccountList
+  type: http
+  seq: 62
+}
+
+get {
+  url: {{baseUrl}}/Ai/UnassignedAccountList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1001
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

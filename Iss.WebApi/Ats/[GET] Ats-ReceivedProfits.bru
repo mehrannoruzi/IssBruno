@@ -1,0 +1,26 @@
+meta {
+  name: [GET] Ats/ReceivedProfits
+  type: http
+  seq: 21
+}
+
+get {
+  url: {{baseUrl}}/Ats/ReceivedProfits
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  ccmsCode: 1
+  getProfitModel: sample-getProfitModel
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

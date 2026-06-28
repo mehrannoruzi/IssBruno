@@ -1,0 +1,28 @@
+meta {
+  name: [GET] Ats/SearchRegistrationRequest
+  type: http
+  seq: 25
+}
+
+get {
+  url: {{baseUrl}}/Ats/SearchRegistrationRequest
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  fullName: sample-fullName
+  mobileNumber: 09120000000
+  nationalCode: 0012345678
+  email: sample@example.com
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

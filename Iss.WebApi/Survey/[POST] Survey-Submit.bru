@@ -1,0 +1,37 @@
+meta {
+  name: [POST] Survey/Submit
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/Survey/Submit
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "Questions":  {
+                        "id":  1
+                    },
+      "RespondentData":  {
+                             "ReviewToken":  "sample-token",
+                             "StartedDateTime":  "sample-StartedDateTime",
+                             "SubmitedByTimer":  "sample-SubmitedByTimer",
+                             "SubmitedDateTime":  "sample-SubmitedDateTime"
+                         },
+      "Variables":  {
+                        "id":  1
+                    }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

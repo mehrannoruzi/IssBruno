@@ -1,0 +1,30 @@
+meta {
+  name: [POST] Faq/UpdateState
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{baseUrl}}/Faq/UpdateState
+  body: json
+  auth: inherit
+}
+
+params:query {
+  faqId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

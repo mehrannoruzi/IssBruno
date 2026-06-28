@@ -1,0 +1,32 @@
+meta {
+  name: [POST] Goftino/SendOperatorVoice
+  type: http
+  seq: 15
+}
+
+post {
+  url: {{baseUrl}}/Goftino/SendOperatorVoice
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "Duration":  1,
+      "VoiceBytes":  {
+                         "id":  1
+                     },
+      "GoftinoOperatorId":  "sample-GoftinoOperatorId",
+      "GoftinoChatId":  "sample-GoftinoChatId",
+      "VoiceName":  "sample-VoiceName"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

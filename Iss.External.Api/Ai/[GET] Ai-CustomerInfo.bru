@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ai/CustomerInfo
+  type: http
+  seq: 16
+}
+
+get {
+  url: {{baseUrl}}/Ai/CustomerInfo
+  body: none
+  auth: inherit
+}
+
+params:query {
+  model: sample-model
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

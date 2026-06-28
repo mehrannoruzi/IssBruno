@@ -1,0 +1,25 @@
+meta {
+  name: [GET] SystemRequestJunction/ChestList
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/SystemRequestJunction/ChestList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  chestFilterDto: sample-chestFilterDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

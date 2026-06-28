@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ai/BlockTransactions
+  type: http
+  seq: 10
+}
+
+get {
+  url: {{baseUrl}}/Ai/BlockTransactions
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  blockId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

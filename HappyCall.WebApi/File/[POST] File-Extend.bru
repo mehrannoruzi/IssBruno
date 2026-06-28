@@ -1,0 +1,26 @@
+meta {
+  name: [POST] File/Extend
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{baseUrl}}/File/Extend
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

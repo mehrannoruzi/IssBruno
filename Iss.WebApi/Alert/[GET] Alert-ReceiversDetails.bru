@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Alert/ReceiversDetails
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/Alert/ReceiversDetails
+  body: none
+  auth: inherit
+}
+
+params:query {
+  alertId: 1
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

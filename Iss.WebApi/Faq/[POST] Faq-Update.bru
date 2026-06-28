@@ -1,0 +1,32 @@
+meta {
+  name: [POST] Faq/Update
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/Faq/Update
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "FaqId":  1,
+      "Answer":  "sample-Answer",
+      "Rank":  1,
+      "SystemRequestId":  1,
+      "Tags":  "sample-Tags",
+      "Question":  "sample-Question",
+      "SystemServiceId":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

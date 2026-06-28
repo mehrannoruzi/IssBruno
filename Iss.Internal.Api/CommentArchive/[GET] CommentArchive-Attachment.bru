@@ -1,0 +1,27 @@
+meta {
+  name: [GET] CommentArchive/Attachment
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/CommentArchive/Attachment
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  ticketId: sample-ticketId
+  commentId: 1
+  attachmentToken: 11111111-1111-1111-1111-111111111111
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,26 @@
+meta {
+  name: [POST] Goftino/UnAssignChat
+  type: http
+  seq: 19
+}
+
+post {
+  url: {{baseUrl}}/Goftino/UnAssignChat
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

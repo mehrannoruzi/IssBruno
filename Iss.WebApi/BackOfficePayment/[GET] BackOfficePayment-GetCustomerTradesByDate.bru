@@ -1,0 +1,25 @@
+meta {
+  name: [GET] BackOfficePayment/GetCustomerTradesByDate
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/BackOfficePayment/GetCustomerTradesByDate
+  body: none
+  auth: inherit
+}
+
+params:query {
+  model: sample-model
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

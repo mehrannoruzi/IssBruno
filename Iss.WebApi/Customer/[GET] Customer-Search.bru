@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Customer/Search
+  type: http
+  seq: 9
+}
+
+get {
+  url: {{baseUrl}}/Customer/Search
+  body: none
+  auth: inherit
+}
+
+params:query {
+  nationalCode: 0012345678
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

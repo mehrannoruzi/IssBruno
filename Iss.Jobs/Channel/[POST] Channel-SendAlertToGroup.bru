@@ -1,0 +1,46 @@
+meta {
+  name: [POST] Channel/SendAlertToGroup
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/Channel/SendAlertToGroup
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "Tags":  "sample-Tags",
+      "RoleId":  1,
+      "Priority":  {
+                       "id":  1
+                   },
+      "Subject":  "sample-Subject",
+      "Type":  {
+                   "id":  1
+               },
+      "IsMandatoryRead":  true,
+      "Text":  "sample-Text",
+      "SectionType":  {
+                          "id":  1
+                      },
+      "ReleaseLevel":  {
+                           "id":  1
+                       },
+      "IsBySystem":  true,
+      "Sender":  "sample-Sender",
+      "AlertId":  1,
+      "OrganizationId":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

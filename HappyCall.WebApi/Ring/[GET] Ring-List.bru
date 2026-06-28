@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ring/List
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/Ring/List
+  body: none
+  auth: inherit
+}
+
+params:query {
+  organizationId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

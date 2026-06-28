@@ -1,0 +1,29 @@
+meta {
+  name: [GET] Ats/TseTrades
+  type: http
+  seq: 29
+}
+
+get {
+  url: {{baseUrl}}/Ats/TseTrades
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  ccmsCode: 1
+  fromDate: sample-fromDate
+  toDate: sample-toDate
+  type: sample-type
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

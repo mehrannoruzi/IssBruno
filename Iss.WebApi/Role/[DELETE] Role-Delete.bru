@@ -1,0 +1,24 @@
+meta {
+  name: [DELETE] Role/Delete
+  type: http
+  seq: 3
+}
+
+delete {
+  url: {{baseUrl}}/Role/Delete
+  body: none
+  auth: inherit
+}
+
+params:query {
+  roleId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

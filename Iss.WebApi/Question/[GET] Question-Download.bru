@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Question/Download
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Question/Download
+  body: none
+  auth: inherit
+}
+
+params:query {
+  questionRequestDto: sample-questionRequestDto
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

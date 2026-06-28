@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ai/AllPaymentsByManager
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/Ai/AllPaymentsByManager
+  body: none
+  auth: inherit
+}
+
+params:query {
+  filter: sample-filter
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

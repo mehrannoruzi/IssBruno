@@ -1,0 +1,25 @@
+meta {
+  name: [GET] SystemRequestItem/Search
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/SystemRequestItem/Search
+  body: none
+  auth: inherit
+}
+
+params:query {
+  systemRequestItemFilterDto: sample-systemRequestItemFilterDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

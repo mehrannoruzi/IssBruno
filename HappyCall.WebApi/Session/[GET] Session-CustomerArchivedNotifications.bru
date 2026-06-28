@@ -1,0 +1,26 @@
+meta {
+  name: [GET] Session/CustomerArchivedNotifications
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Session/CustomerArchivedNotifications
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  mobileNumber: 09120000000
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

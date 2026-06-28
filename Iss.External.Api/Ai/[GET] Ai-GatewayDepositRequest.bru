@@ -1,0 +1,27 @@
+meta {
+  name: [GET] Ai/GatewayDepositRequest
+  type: http
+  seq: 33
+}
+
+get {
+  url: {{baseUrl}}/Ai/GatewayDepositRequest
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  fromDate: 2026-05-12T10:00:00Z
+  toDate: 2026-05-12T10:00:00Z
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

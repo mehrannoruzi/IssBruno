@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ai/DepositRequestHistories
+  type: http
+  seq: 25
+}
+
+get {
+  url: {{baseUrl}}/Ai/DepositRequestHistories
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  paymentRequestId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

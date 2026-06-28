@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Report/Search
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Report/Search
+  body: none
+  auth: inherit
+}
+
+params:query {
+  searchHcReportDto: sample-searchHcReportDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

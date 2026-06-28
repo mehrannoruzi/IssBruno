@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Chat/HistoryMessages
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/Chat/HistoryMessages
+  body: none
+  auth: inherit
+}
+
+params:query {
+  chatId: 1
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

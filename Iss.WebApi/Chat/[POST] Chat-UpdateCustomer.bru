@@ -1,0 +1,73 @@
+meta {
+  name: [POST] Chat/UpdateCustomer
+  type: http
+  seq: 14
+}
+
+post {
+  url: {{baseUrl}}/Chat/UpdateCustomer
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "Chat":  {
+                   "Parent":  {
+                                  "id":  1
+                              },
+                   "User":  {
+                                "id":  1
+                            },
+                   "Customer":  {
+                                    "id":  1
+                                },
+                   "ChatId":  1,
+                   "Session":  {
+                                   "id":  1
+                               },
+                   "ExternalService":  {
+                                           "id":  1
+                                       }
+               },
+      "Customer":  {
+                       "Branch":  {
+                                      "id":  1
+                                  },
+                       "CustomerTags":  {
+                                            "id":  1
+                                        },
+                       "Tickets":  {
+                                       "id":  1
+                                   },
+                       "CustomerId":  1,
+                       "Creator":  {
+                                       "id":  1
+                                   },
+                       "Surveys":  {
+                                       "id":  1
+                                   },
+                       "CustomerAbuseReports":  {
+                                                    "id":  1
+                                                },
+                       "CustomerConventions":  {
+                                                   "id":  1
+                                               },
+                       "Region":  {
+                                      "id":  1
+                                  }
+                   },
+      "Session":  {
+                      "id":  1
+                  }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

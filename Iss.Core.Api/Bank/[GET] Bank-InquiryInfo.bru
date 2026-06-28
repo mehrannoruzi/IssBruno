@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Bank/InquiryInfo
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/Bank/InquiryInfo
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

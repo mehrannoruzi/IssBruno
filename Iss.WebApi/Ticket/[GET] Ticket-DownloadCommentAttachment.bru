@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ticket/DownloadCommentAttachment
+  type: http
+  seq: 17
+}
+
+get {
+  url: {{baseUrl}}/Ticket/DownloadCommentAttachment
+  body: none
+  auth: inherit
+}
+
+params:query {
+  commentId: 1
+  attachmentToken: 11111111-1111-1111-1111-111111111111
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ai/DecisionResultForStock
+  type: http
+  seq: 20
+}
+
+get {
+  url: {{baseUrl}}/Ai/DecisionResultForStock
+  body: none
+  auth: inherit
+}
+
+params:query {
+  getUserRequestResultDto: sample-getUserRequestResultDto
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

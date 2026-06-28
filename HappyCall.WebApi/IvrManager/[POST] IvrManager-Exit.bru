@@ -1,0 +1,24 @@
+meta {
+  name: [POST] IvrManager/Exit
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/IvrManager/Exit
+  body: none
+  auth: inherit
+}
+
+params:query {
+  activityId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

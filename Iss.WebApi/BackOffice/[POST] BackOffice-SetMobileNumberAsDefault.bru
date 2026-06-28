@@ -1,0 +1,28 @@
+meta {
+  name: [POST] BackOffice/SetMobileNumberAsDefault
+  type: http
+  seq: 20
+}
+
+post {
+  url: {{baseUrl}}/BackOffice/SetMobileNumberAsDefault
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "ContactCode":  1,
+      "CustomerId":  1,
+      "SessionId":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,27 @@
+meta {
+  name: [POST] Authentication/RefreshTokenAsync
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/Authentication/RefreshTokenAsync
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "AccessToken":  "sample-token",
+      "RefreshToken":  "sample-token"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,45 @@
+meta {
+  name: [POST] Alert/Send
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{baseUrl}}/Alert/Send
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "IsSend":  true,
+      "ReleaseLevel":  {
+                           "id":  1
+                       },
+      "Text":  "sample-Text",
+      "SendDate":  "2026-05-12T10:00:00Z",
+      "IsImmediateSend":  true,
+      "Type":  {
+                   "id":  1
+               },
+      "Tags":  "sample-Tags",
+      "ExpireDate":  "2026-05-12T10:00:00Z",
+      "Subject":  "sample-Subject",
+      "ReasonType":  {
+                         "id":  1
+                     },
+      "IsMandatoryRead":  true,
+      "Priority":  {
+                       "id":  1
+                   }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Customer/ActivitiesCount
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Customer/ActivitiesCount
+  body: none
+  auth: inherit
+}
+
+params:query {
+  customerId: 1
+  mobileNumber: 09120000000
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

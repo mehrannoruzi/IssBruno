@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ai/PaymentRequestStateHistory
+  type: http
+  seq: 46
+}
+
+get {
+  url: {{baseUrl}}/Ai/PaymentRequestStateHistory
+  body: none
+  auth: inherit
+}
+
+params:query {
+  paymentRequestCode: 1
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

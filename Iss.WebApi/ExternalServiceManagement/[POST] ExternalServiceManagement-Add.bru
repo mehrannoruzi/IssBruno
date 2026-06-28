@@ -1,0 +1,39 @@
+meta {
+  name: [POST] ExternalServiceManagement/Add
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/ExternalServiceManagement/Add
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "ExternalServiceId":  1,
+      "NameEn":  "sample-NameEn",
+      "Name":  "sample-Name",
+      "IsActive":  true,
+      "UserName":  "sample-UserName",
+      "Password":  "P@ssw0rd123",
+      "SessionCloseDayCount":  1,
+      "UnAuthenticatedChatKey":  "sample-UnAuthenticatedChatKey",
+      "ExpireTokenTime":  "2026-05-12T10:00:00Z",
+      "Token":  "11111111-1111-1111-1111-111111111111",
+      "TicketUrl":  "sample-TicketUrl",
+      "FetchDelayTime":  1,
+      "RefreshToken":  "sample-token",
+      "AuthenticatedChatKey":  "sample-AuthenticatedChatKey"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

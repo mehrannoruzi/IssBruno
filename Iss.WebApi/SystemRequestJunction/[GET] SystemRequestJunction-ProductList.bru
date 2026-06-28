@@ -1,0 +1,25 @@
+meta {
+  name: [GET] SystemRequestJunction/ProductList
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/SystemRequestJunction/ProductList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  productFilterDto: sample-productFilterDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

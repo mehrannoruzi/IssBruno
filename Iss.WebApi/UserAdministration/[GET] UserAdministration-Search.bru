@@ -1,0 +1,25 @@
+meta {
+  name: [GET] UserAdministration/Search
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/UserAdministration/Search
+  body: none
+  auth: inherit
+}
+
+params:query {
+  searchUserDto: sample-searchUserDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

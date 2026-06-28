@@ -1,0 +1,31 @@
+meta {
+  name: [POST] Notification/SetDefaultProvider
+  type: http
+  seq: 13
+}
+
+post {
+  url: {{baseUrl}}/Notification/SetDefaultProvider
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "NotificationProviderId":  1,
+      "IsDefault":  true,
+      "ProviderType":  {
+                           "id":  1
+                       },
+      "Name":  "sample-Name"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

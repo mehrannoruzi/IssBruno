@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ai/RegistrationInfo
+  type: http
+  seq: 54
+}
+
+get {
+  url: {{baseUrl}}/Ai/RegistrationInfo
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  followUpTaskId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

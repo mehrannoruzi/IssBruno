@@ -1,0 +1,34 @@
+meta {
+  name: [GET] Voip/Call
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Voip/Call?mobileNumber=+989120000010&nationalCode=99999999991&operatorCode=2035&token=E6AC959B-12FE-4279-9E55-09D191F96DFDD&subjects=sample-subjects&securities=sample-securities&services=sample-services&description=sample-description&IsSendToACD=True&VoiceUniqueId=sample-VoiceUniqueId
+  body: none
+  auth: inherit
+}
+
+params:query {
+  mobileNumber: +989120000010
+  nationalCode: 99999999991
+  operatorCode: 2035
+  token: E6AC959B-12FE-4279-9E55-09D191F96DFDD
+  subjects: sample-subjects
+  securities: sample-securities
+  services: sample-services
+  description: sample-description
+  IsSendToACD: True
+  VoiceUniqueId: sample-VoiceUniqueId
+  ~isTest: True
+}
+
+headers {
+  Accept: application/json
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

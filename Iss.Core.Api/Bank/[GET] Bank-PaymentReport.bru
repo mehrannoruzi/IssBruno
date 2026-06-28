@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Bank/PaymentReport
+  type: http
+  seq: 8
+}
+
+get {
+  url: {{baseUrl}}/Bank/PaymentReport
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

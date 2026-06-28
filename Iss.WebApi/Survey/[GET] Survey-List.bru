@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Survey/List
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Survey/List
+  body: none
+  auth: inherit
+}
+
+params:query {
+  listSurveyDto: sample-listSurveyDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

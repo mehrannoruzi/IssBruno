@@ -1,0 +1,42 @@
+meta {
+  name: [POST] Menu/Update
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{baseUrl}}/Menu/Update
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "ChildMenus":  {
+                         "id":  1
+                     },
+      "MenuInRoles":  {
+                          "id":  1
+                      },
+      "Path":  "sample-Path",
+      "ParentId":  1,
+      "Parent":  {
+                     "id":  1
+                 },
+      "OrderPriority":  1,
+      "Icon":  "sample-Icon",
+      "MenuId":  1,
+      "Name":  "sample-Name",
+      "IsTitle":  true,
+      "ShowInMenu":  true
+  }
+}
+
+settings {
+  encodeUrl: true
+}

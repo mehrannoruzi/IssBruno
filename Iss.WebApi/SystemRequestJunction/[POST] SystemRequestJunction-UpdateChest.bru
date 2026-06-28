@@ -1,0 +1,26 @@
+meta {
+  name: [POST] SystemRequestJunction/UpdateChest
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{baseUrl}}/SystemRequestJunction/UpdateChest
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

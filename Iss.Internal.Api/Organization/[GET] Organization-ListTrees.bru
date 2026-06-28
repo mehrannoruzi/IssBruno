@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Organization/ListTrees
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/Organization/ListTrees
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

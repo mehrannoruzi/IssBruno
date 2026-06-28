@@ -1,0 +1,24 @@
+meta {
+  name: [GET] ATS/FetchCustomerPaymentRequests
+  type: http
+  seq: 16
+}
+
+get {
+  url: {{baseUrl}}/ATS/FetchCustomerPaymentRequests
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,24 @@
+meta {
+  name: [GET] UserInRole/Roles
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/UserInRole/Roles
+  body: none
+  auth: inherit
+}
+
+params:query {
+  username: sample-username
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,26 @@
+meta {
+  name: [GET] Chat/Messages
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/Chat/Messages
+  body: none
+  auth: inherit
+}
+
+params:query {
+  providerChatId: sample-providerChatId
+  chatId: 1
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

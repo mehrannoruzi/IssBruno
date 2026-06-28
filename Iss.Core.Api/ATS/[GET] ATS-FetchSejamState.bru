@@ -1,0 +1,24 @@
+meta {
+  name: [GET] ATS/FetchSejamState
+  type: http
+  seq: 26
+}
+
+get {
+  url: {{baseUrl}}/ATS/FetchSejamState
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

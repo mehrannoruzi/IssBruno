@@ -1,0 +1,29 @@
+meta {
+  name: [POST] Alert/AddForReminder
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/Alert/AddForReminder
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "RemindDate":  "2026-05-12T10:00:00Z",
+      "UserId":  "11111111-1111-1111-1111-111111111111",
+      "Text":  "sample-Text",
+      "IsImmediate":  true
+  }
+}
+
+settings {
+  encodeUrl: true
+}

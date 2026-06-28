@@ -1,0 +1,26 @@
+meta {
+  name: [POST] Goftino/TransferChat
+  type: http
+  seq: 18
+}
+
+post {
+  url: {{baseUrl}}/Goftino/TransferChat
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

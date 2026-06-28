@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ticket/SyncNotesWithAgah
+  type: http
+  seq: 30
+}
+
+get {
+  url: {{baseUrl}}/Ticket/SyncNotesWithAgah
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ticketId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,25 @@
+meta {
+  name: [POST] Goftino/UnAuthenticatedAIWebHook
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/Goftino/UnAuthenticatedAIWebHook
+  body: none
+  auth: inherit
+}
+
+params:query {
+  exId: sample-exId
+  token: sample-token
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

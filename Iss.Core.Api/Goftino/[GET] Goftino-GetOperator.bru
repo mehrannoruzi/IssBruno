@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Goftino/GetOperator
+  type: http
+  seq: 10
+}
+
+get {
+  url: {{baseUrl}}/Goftino/GetOperator
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

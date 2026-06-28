@@ -1,0 +1,43 @@
+meta {
+  name: [POST] Ring/AddCallAnswer
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/Ring/AddCallAnswer
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "AnswerCall":  {
+                         "AnswerCallId":  1,
+                         "User":  {
+                                      "id":  1
+                                  },
+                         "Session":  {
+                                         "id":  1
+                                     },
+                         "Customer":  {
+                                          "id":  1
+                                      }
+                     },
+      "Session":  {
+                      "id":  1
+                  },
+      "Reminder":  {
+                       "id":  1
+                   }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

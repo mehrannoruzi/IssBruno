@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Call/List
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Call/List
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1001
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

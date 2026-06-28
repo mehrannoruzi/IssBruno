@@ -1,0 +1,24 @@
+meta {
+  name: [DELETE] MenuInRole/Delete
+  type: http
+  seq: 3
+}
+
+delete {
+  url: {{baseUrl}}/MenuInRole/Delete
+  body: none
+  auth: inherit
+}
+
+params:query {
+  id: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

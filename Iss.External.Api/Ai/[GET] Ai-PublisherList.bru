@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Ai/PublisherList
+  type: http
+  seq: 47
+}
+
+get {
+  url: {{baseUrl}}/Ai/PublisherList
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

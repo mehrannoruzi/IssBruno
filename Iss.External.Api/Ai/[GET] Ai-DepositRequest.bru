@@ -1,0 +1,27 @@
+meta {
+  name: [GET] Ai/DepositRequest
+  type: http
+  seq: 24
+}
+
+get {
+  url: {{baseUrl}}/Ai/DepositRequest
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  dateType: sample-dateType
+  fromDate: sample-fromDate
+  toDate: sample-toDate
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

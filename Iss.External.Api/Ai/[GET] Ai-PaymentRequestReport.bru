@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ai/PaymentRequestReport
+  type: http
+  seq: 45
+}
+
+get {
+  url: {{baseUrl}}/Ai/PaymentRequestReport
+  body: none
+  auth: inherit
+}
+
+params:query {
+  model: sample-model
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

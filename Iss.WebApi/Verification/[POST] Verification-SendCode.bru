@@ -1,0 +1,28 @@
+meta {
+  name: [POST] Verification/SendCode
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/api/Verification/SendCode
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+    "mobileNumber": "09301919109",
+    "sessionId": 12
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

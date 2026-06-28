@@ -1,0 +1,27 @@
+meta {
+  name: [POST] UserAdministration/SetBlock
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/UserAdministration/SetBlock
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "IsBlock":  true,
+      "UserName":  "sample-UserName"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

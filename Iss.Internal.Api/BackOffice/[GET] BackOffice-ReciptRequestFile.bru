@@ -1,0 +1,24 @@
+meta {
+  name: [GET] BackOffice/ReciptRequestFile
+  type: http
+  seq: 12
+}
+
+get {
+  url: {{baseUrl}}/BackOffice/ReciptRequestFile
+  body: none
+  auth: inherit
+}
+
+params:query {
+  requestCode: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

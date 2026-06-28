@@ -1,0 +1,33 @@
+meta {
+  name: [POST] CustomerTag/Delete
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/CustomerTag/Delete
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "TagIds":  {
+                     "id":  1
+                 },
+      "CustomerId":  1,
+      "CustomerTagId":  1,
+      "Session":  {
+                      "id":  1
+                  }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

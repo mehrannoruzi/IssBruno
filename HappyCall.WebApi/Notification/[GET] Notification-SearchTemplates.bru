@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Notification/SearchTemplates
+  type: http
+  seq: 10
+}
+
+get {
+  url: {{baseUrl}}/Notification/SearchTemplates
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

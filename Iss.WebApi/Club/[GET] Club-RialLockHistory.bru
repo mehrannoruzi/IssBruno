@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Club/RialLockHistory
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Club/RialLockHistory
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  clubMemberCode: sample-clubMemberCode
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

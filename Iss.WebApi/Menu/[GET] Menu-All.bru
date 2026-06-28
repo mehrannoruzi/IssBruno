@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Menu/All
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/Menu/All
+  body: none
+  auth: inherit
+}
+
+params:query {
+  justParents: True
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,29 @@
+meta {
+  name: [GET] TicketArchive/AttachmentList
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/v{version:apiVersion}/TicketArchive/AttachmentList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ticketId: sample-ticketId
+  ccmsCode: 1
+}
+
+params:path {
+  version:apiVersion: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

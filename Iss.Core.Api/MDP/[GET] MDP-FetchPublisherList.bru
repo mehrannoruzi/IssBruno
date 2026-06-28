@@ -1,0 +1,20 @@
+meta {
+  name: [GET] MDP/FetchPublisherList
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/MDP/FetchPublisherList
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

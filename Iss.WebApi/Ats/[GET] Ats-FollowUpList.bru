@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ats/FollowUpList
+  type: http
+  seq: 16
+}
+
+get {
+  url: {{baseUrl}}/Ats/FollowUpList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  ccmsCode: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

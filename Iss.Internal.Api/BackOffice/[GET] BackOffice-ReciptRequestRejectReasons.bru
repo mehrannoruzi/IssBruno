@@ -1,0 +1,24 @@
+meta {
+  name: [GET] BackOffice/ReciptRequestRejectReasons
+  type: http
+  seq: 14
+}
+
+get {
+  url: {{baseUrl}}/BackOffice/ReciptRequestRejectReasons
+  body: none
+  auth: inherit
+}
+
+params:query {
+  requestCode: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

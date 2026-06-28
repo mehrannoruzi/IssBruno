@@ -1,0 +1,26 @@
+meta {
+  name: [POST] Customer/AddExternalCallRequestList
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/Customer/AddExternalCallRequestList
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Session/GetCustomer
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/Session/GetCustomer
+  body: none
+  auth: inherit
+}
+
+params:query {
+  model: sample-model
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

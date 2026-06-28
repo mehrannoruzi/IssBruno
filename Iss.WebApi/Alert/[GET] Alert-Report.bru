@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Alert/Report
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/Alert/Report
+  body: none
+  auth: inherit
+}
+
+params:query {
+  alertFilterDto: sample-alertFilterDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

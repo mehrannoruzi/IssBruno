@@ -1,0 +1,25 @@
+meta {
+  name: [GET] CallTiming/List
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/CallTiming/List
+  body: none
+  auth: inherit
+}
+
+params:query {
+  callTimingDto: sample-callTimingDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

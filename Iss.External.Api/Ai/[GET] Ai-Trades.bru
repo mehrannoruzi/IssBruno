@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ai/Trades
+  type: http
+  seq: 57
+}
+
+get {
+  url: {{baseUrl}}/Ai/Trades
+  body: none
+  auth: inherit
+}
+
+params:query {
+  model: sample-model
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

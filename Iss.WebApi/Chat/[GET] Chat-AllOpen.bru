@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Chat/AllOpen
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Chat/AllOpen
+  body: none
+  auth: inherit
+}
+
+params:query {
+  includeMessages: True
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

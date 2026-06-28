@@ -1,0 +1,24 @@
+meta {
+  name: [GET] BackOffice/DecisionResultForOption
+  type: http
+  seq: 8
+}
+
+get {
+  url: {{baseUrl}}/BackOffice/DecisionResultForOption
+  body: none
+  auth: inherit
+}
+
+params:query {
+  getUserRequestResultDto: sample-getUserRequestResultDto
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

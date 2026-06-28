@@ -1,0 +1,28 @@
+meta {
+  name: [GET] Ai/TseTrades
+  type: http
+  seq: 60
+}
+
+get {
+  url: {{baseUrl}}/Ai/TseTrades
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  fromDate: sample-fromDate
+  toDate: sample-toDate
+  type: sample-type
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

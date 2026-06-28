@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Club/IndividualRialReport
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/Club/IndividualRialReport
+  body: none
+  auth: inherit
+}
+
+params:query {
+  filters: sample-filters
+  paging: sample-paging
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

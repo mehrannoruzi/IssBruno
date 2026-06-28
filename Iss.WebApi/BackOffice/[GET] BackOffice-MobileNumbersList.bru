@@ -1,0 +1,25 @@
+meta {
+  name: [GET] BackOffice/MobileNumbersList
+  type: http
+  seq: 18
+}
+
+get {
+  url: {{baseUrl}}/BackOffice/MobileNumbersList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  ccmsCode: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

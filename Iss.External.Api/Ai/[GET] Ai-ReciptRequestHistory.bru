@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ai/ReciptRequestHistory
+  type: http
+  seq: 51
+}
+
+get {
+  url: {{baseUrl}}/Ai/ReciptRequestHistory
+  body: none
+  auth: inherit
+}
+
+params:query {
+  requestCode: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

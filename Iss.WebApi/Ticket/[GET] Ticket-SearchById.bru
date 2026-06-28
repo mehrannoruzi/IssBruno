@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ticket/SearchById
+  type: http
+  seq: 27
+}
+
+get {
+  url: {{baseUrl}}/Ticket/SearchById
+  body: none
+  auth: inherit
+}
+
+params:query {
+  customerId: 1
+  ticketId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

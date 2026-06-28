@@ -1,0 +1,26 @@
+meta {
+  name: [POST] Asoodeh/StoreExitRequest
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{baseUrl}}/Asoodeh/StoreExitRequest
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

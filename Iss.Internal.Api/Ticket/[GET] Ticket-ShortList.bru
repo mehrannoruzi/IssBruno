@@ -1,0 +1,26 @@
+meta {
+  name: [GET] Ticket/ShortList
+  type: http
+  seq: 21
+}
+
+get {
+  url: {{baseUrl}}/Ticket/ShortList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  externalServiceModel: sample-externalServiceModel
+  customerTicketListDto: sample-customerTicketListDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

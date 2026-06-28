@@ -1,0 +1,24 @@
+meta {
+  name: [GET] BIProxy/GetToken
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/BIProxy/GetToken
+  body: none
+  auth: inherit
+}
+
+params:query {
+  reportCode: sample-reportCode
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

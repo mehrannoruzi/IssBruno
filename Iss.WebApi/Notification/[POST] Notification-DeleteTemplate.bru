@@ -1,0 +1,39 @@
+meta {
+  name: [POST] Notification/DeleteTemplate
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{baseUrl}}/Notification/DeleteTemplate
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "NotificationTemplateId":  1,
+      "Type":  {
+                   "id":  1
+               },
+      "MessageType":  {
+                          "id":  1
+                      },
+      "SystemRequestId":  1,
+      "SystemRequest":  {
+                            "id":  1
+                        },
+      "Message":  "sample-Message",
+      "Order":  1,
+      "IsActive":  true
+  }
+}
+
+settings {
+  encodeUrl: true
+}

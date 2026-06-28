@@ -1,0 +1,24 @@
+meta {
+  name: [GET] BackOffice/UnassignedAccountList
+  type: http
+  seq: 16
+}
+
+get {
+  url: {{baseUrl}}/BackOffice/UnassignedAccountList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1001
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

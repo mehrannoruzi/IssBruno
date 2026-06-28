@@ -1,0 +1,25 @@
+meta {
+  name: [GET] QcCall/AllChat
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/QcCall/AllChat
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

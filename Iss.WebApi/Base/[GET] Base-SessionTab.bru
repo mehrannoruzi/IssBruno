@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Base/SessionTab
+  type: http
+  seq: 9
+}
+
+get {
+  url: {{baseUrl}}/Base/SessionTab
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

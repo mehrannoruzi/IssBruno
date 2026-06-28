@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Session/LastOpen
+  type: http
+  seq: 8
+}
+
+get {
+  url: {{baseUrl}}/Session/LastOpen
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  type: sample-type
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,25 @@
+meta {
+  name: [GET] SystemRequestJunction/OrganizationUnitList
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/SystemRequestJunction/OrganizationUnitList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  organizationUnitFilter: sample-organizationUnitFilter
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

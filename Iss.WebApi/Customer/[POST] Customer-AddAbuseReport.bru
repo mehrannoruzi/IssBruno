@@ -1,0 +1,105 @@
+meta {
+  name: [POST] Customer/AddAbuseReport
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/Customer/AddAbuseReport
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "Gender":  1,
+      "AutoVerifyState":  {
+                              "id":  1
+                          },
+      "IsActive":  true,
+      "UserName":  "sample-UserName",
+      "MobileNumber":  "09120000000",
+      "BranchId":  1,
+      "AtsCustomerId":  1,
+      "IsForTest":  true,
+      "IsForeign":  true,
+      "IsAuthenticated":  true,
+      "LastName":  "sample-LastName",
+      "CustomerAbuseReport":  {
+                                  "InsertDateMi":  "2026-05-12T10:00:00Z",
+                                  "Type":  {
+                                               "id":  1
+                                           },
+                                  "InsertDateSh":  "sample-InsertDateSh",
+                                  "CustomerId":  1,
+                                  "Customer":  {
+                                                   "id":  1
+                                               },
+                                  "Reason":  {
+                                                 "id":  1
+                                             },
+                                  "Description":  "sample-Description",
+                                  "CustomerAbuseReportId":  1,
+                                  "UserId":  "11111111-1111-1111-1111-111111111111",
+                                  "User":  {
+                                               "id":  1
+                                           }
+                              },
+      "BourseCode":  "sample-BourseCode",
+      "FatherName":  "sample-FatherName",
+      "Session":  {
+                      "id":  1
+                  },
+      "CcmsCode":  1,
+      "ReceptionDate":  "2026-05-12T10:00:00Z",
+      "Title":  "sample-Title",
+      "IsBasketCustomer":  true,
+      "Email":  "sample@example.com",
+      "CreateDate":  "2026-05-12T10:00:00Z",
+      "RegionId":  1,
+      "NationalCode":  "0012345678",
+      "IsLock":  true,
+      "IsClubMember":  true,
+      "AuthenticatedDate":  "2026-05-12T10:00:00Z",
+      "ConventionCode":  "sample-ConventionCode",
+      "Type":  1,
+      "IsAuthorizeByAgah":  true,
+      "FirstName":  "sample-FirstName",
+      "Customer":  {
+                       "Branch":  {
+                                      "id":  1
+                                  },
+                       "CustomerTags":  {
+                                            "id":  1
+                                        },
+                       "Tickets":  {
+                                       "id":  1
+                                   },
+                       "CustomerId":  1,
+                       "Creator":  {
+                                       "id":  1
+                                   },
+                       "Surveys":  {
+                                       "id":  1
+                                   },
+                       "CustomerAbuseReports":  {
+                                                    "id":  1
+                                                },
+                       "CustomerConventions":  {
+                                                   "id":  1
+                                               },
+                       "Region":  {
+                                      "id":  1
+                                  }
+                   }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

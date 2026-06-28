@@ -1,0 +1,24 @@
+meta {
+  name: [GET] BackOfficePayment/GetOfflineHistoryByRequestNumber
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/BackOfficePayment/GetOfflineHistoryByRequestNumber
+  body: none
+  auth: inherit
+}
+
+params:query {
+  requestNumber: 1001
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Asoodeh/GetCustomerOngoingInvestmentBalance
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/Asoodeh/GetCustomerOngoingInvestmentBalance
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ai/OfflineRequest
+  type: http
+  seq: 41
+}
+
+get {
+  url: {{baseUrl}}/Ai/OfflineRequest
+  body: none
+  auth: inherit
+}
+
+params:query {
+  model: sample-model
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

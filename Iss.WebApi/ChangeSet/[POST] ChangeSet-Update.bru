@@ -1,0 +1,33 @@
+meta {
+  name: [POST] ChangeSet/Update
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/ChangeSet/Update
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "ChangeSetId":  1,
+      "Changes":  "sample-Changes",
+      "Type":  {
+                   "id":  1
+               },
+      "Version":  "sample-Version",
+      "InsertDateMi":  "2026-05-12T10:00:00Z",
+      "InsertDateSh":  "sample-InsertDateSh"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

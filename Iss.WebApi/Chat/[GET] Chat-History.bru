@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Chat/History
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Chat/History
+  body: none
+  auth: inherit
+}
+
+params:query {
+  customerId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

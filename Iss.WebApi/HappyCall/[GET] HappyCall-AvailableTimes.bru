@@ -1,0 +1,20 @@
+meta {
+  name: [GET] HappyCall/AvailableTimes
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/HappyCall/AvailableTimes
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

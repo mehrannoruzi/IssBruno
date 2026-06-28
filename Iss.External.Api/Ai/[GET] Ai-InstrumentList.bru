@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Ai/InstrumentList
+  type: http
+  seq: 37
+}
+
+get {
+  url: {{baseUrl}}/Ai/InstrumentList
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

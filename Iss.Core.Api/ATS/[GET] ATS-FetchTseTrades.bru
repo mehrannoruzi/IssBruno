@@ -1,0 +1,24 @@
+meta {
+  name: [GET] ATS/FetchTseTrades
+  type: http
+  seq: 27
+}
+
+get {
+  url: {{baseUrl}}/ATS/FetchTseTrades
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Menu/GetMenu
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/Menu/GetMenu
+  body: none
+  auth: inherit
+}
+
+params:query {
+  menuSearchFilter: sample-menuSearchFilter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

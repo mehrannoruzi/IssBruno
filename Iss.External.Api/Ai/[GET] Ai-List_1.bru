@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ai/List_1
+  type: http
+  seq: 39
+}
+
+get {
+  url: {{baseUrl}}/Ai/List
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1001
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,30 @@
+meta {
+  name: [POST] Ticket/FastClose
+  type: http
+  seq: 19
+}
+
+post {
+  url: {{baseUrl}}/Ticket/FastClose
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "FinalAnswer":  "sample-FinalAnswer",
+      "TicketId":  1,
+      "TicketAttachmentIds":  {
+                                  "id":  1
+                              }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

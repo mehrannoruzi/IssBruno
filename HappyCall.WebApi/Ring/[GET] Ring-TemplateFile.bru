@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ring/TemplateFile
+  type: http
+  seq: 16
+}
+
+get {
+  url: {{baseUrl}}/Ring/TemplateFile
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ringId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

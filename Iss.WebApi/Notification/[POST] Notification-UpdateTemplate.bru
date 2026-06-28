@@ -1,0 +1,26 @@
+meta {
+  name: [POST] Notification/UpdateTemplate
+  type: http
+  seq: 17
+}
+
+post {
+  url: {{baseUrl}}/Notification/UpdateTemplate
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Goftino/GetCustomerData
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/Goftino/GetCustomerData
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

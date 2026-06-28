@@ -1,0 +1,26 @@
+meta {
+  name: [GET] Ai/TransactionsWithAggregation
+  type: http
+  seq: 59
+}
+
+get {
+  url: {{baseUrl}}/Ai/TransactionsWithAggregation
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  fromDate: sample-fromDate
+  toDate: sample-toDate
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

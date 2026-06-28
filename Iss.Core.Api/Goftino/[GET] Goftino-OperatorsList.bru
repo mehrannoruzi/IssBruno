@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Goftino/OperatorsList
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/Goftino/OperatorsList
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

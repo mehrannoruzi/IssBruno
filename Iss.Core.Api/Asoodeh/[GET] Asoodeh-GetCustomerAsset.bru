@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Asoodeh/GetCustomerAsset
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Asoodeh/GetCustomerAsset
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

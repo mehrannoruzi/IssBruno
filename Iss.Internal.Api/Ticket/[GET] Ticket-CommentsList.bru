@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ticket/CommentsList
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/Ticket/CommentsList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  supportCommentsList: sample-supportCommentsList
+  paging: sample-paging
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

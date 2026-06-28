@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Call/FetchAutomationData
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/Call/FetchAutomationData
+  body: none
+  auth: inherit
+}
+
+params:query {
+  externalServiceToken: 11111111-1111-1111-1111-111111111111
+  callersListDto: sample-callersListDto
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Authorization/LogoutAsync
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/Authorization/~/logout
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

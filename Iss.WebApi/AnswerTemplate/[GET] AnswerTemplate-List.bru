@@ -1,0 +1,25 @@
+meta {
+  name: [GET] AnswerTemplate/List
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/AnswerTemplate/List
+  body: none
+  auth: inherit
+}
+
+params:query {
+  answerTemplateFilter: sample-answerTemplateFilter
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

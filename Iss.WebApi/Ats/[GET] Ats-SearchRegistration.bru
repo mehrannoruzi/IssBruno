@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ats/SearchRegistration
+  type: http
+  seq: 24
+}
+
+get {
+  url: {{baseUrl}}/Ats/SearchRegistration
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  nationalCode: 0012345678
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

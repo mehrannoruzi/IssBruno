@@ -1,0 +1,24 @@
+meta {
+  name: [GET] BackOffice/ConventionsByCcmsCode
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/BackOffice/ConventionsByCcmsCode
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

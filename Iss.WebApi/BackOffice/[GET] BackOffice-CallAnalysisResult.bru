@@ -1,0 +1,24 @@
+meta {
+  name: [GET] BackOffice/CallAnalysisResult
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/BackOffice/CallAnalysisResult
+  body: none
+  auth: inherit
+}
+
+params:query {
+  voiceUniqueId: sample-voiceUniqueId
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Portfo/ChangeBrokerList
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/Portfo/ChangeBrokerList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  model: sample-model
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

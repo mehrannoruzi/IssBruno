@@ -1,0 +1,30 @@
+meta {
+  name: [POST] CallDispatch/Update
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/CallDispatch/Update
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "ReviewerDescription":  "sample-ReviewerDescription",
+      "Securities":  "sample-Securities",
+      "Services":  "sample-Services",
+      "Subjects":  "sample-Subjects",
+      "SessionId":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

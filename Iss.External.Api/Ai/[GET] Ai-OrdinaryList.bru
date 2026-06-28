@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ai/OrdinaryList
+  type: http
+  seq: 43
+}
+
+get {
+  url: {{baseUrl}}/Ai/OrdinaryList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

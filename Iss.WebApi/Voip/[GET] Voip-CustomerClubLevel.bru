@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Voip/CustomerClubLevel
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/Voip/CustomerClubLevel
+  body: none
+  auth: inherit
+}
+
+params:query {
+  nationalCode: 0012345678
+  token: sample-token
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,27 @@
+meta {
+  name: [POST] Ticket/ReSendToQueue
+  type: http
+  seq: 25
+}
+
+post {
+  url: {{baseUrl}}/Ticket/ReSendToQueue
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "TicketId":  1,
+      "Date":  "sample-Date"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

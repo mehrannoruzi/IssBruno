@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Base/Instruments
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/Base/Instruments
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

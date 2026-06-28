@@ -1,0 +1,24 @@
+meta {
+  name: [GET] UserAdministration/List
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/UserAdministration/List
+  body: none
+  auth: inherit
+}
+
+params:query {
+  searchUserDto: sample-searchUserDto
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,24 @@
+meta {
+  name: [GET] SystemService/SystemService
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/SystemService/{systemServiceId}
+  body: none
+  auth: inherit
+}
+
+params:path {
+  systemServiceId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

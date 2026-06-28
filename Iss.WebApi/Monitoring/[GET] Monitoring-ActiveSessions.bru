@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Monitoring/ActiveSessions
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Monitoring/ActiveSessions
+  body: none
+  auth: inherit
+}
+
+params:query {
+  externalServiceId: 1
+  sessionType: sample-sessionType
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

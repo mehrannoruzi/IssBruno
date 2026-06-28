@@ -1,0 +1,26 @@
+meta {
+  name: [POST] SystemRequestJunction/UpdateOrganizationUnit
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{baseUrl}}/SystemRequestJunction/UpdateOrganizationUnit
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

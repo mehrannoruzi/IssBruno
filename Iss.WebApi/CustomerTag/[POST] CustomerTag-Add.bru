@@ -1,0 +1,33 @@
+meta {
+  name: [POST] CustomerTag/Add
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/CustomerTag/Add
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "TagIds":  {
+                     "id":  1
+                 },
+      "CustomerId":  1,
+      "CustomerTagId":  1,
+      "Session":  {
+                      "id":  1
+                  }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

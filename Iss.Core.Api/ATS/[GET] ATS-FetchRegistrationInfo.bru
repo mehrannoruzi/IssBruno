@@ -1,0 +1,24 @@
+meta {
+  name: [GET] ATS/FetchRegistrationInfo
+  type: http
+  seq: 25
+}
+
+get {
+  url: {{baseUrl}}/ATS/FetchRegistrationInfo
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

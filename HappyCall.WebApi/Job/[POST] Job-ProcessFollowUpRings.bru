@@ -1,0 +1,20 @@
+meta {
+  name: [POST] Job/ProcessFollowUpRings
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/Job/ProcessFollowUpRings
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

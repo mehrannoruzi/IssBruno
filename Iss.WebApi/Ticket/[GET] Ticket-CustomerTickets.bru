@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ticket/CustomerTickets
+  type: http
+  seq: 13
+}
+
+get {
+  url: {{baseUrl}}/Ticket/CustomerTickets
+  body: none
+  auth: inherit
+}
+
+params:query {
+  searchDto: sample-searchDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

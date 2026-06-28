@@ -1,0 +1,25 @@
+meta {
+  name: [GET] BackOffice/ReceiptRequestReport
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/BackOffice/ReceiptRequestReport
+  body: none
+  auth: inherit
+}
+
+params:query {
+  filter: sample-filter
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

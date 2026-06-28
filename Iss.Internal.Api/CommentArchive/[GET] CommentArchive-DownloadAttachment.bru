@@ -1,0 +1,24 @@
+meta {
+  name: [GET] CommentArchive/DownloadAttachment
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/CommentArchive/DownloadAttachment
+  body: none
+  auth: inherit
+}
+
+params:query {
+  commentAttachment: sample-commentAttachment
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

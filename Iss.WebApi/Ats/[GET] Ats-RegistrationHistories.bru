@@ -1,0 +1,26 @@
+meta {
+  name: [GET] Ats/RegistrationHistories
+  type: http
+  seq: 22
+}
+
+get {
+  url: {{baseUrl}}/Ats/RegistrationHistories
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  ccmsCode: 1
+  followUpTaskId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

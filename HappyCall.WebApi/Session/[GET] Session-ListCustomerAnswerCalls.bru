@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Session/ListCustomerAnswerCalls
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/Session/ListCustomerAnswerCalls
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  customerId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

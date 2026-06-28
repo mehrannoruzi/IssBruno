@@ -1,0 +1,48 @@
+meta {
+  name: [POST] Ticket/AddReminder
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/Ticket/AddReminder
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "Reminder":  {
+                       "ReminderId":  1,
+                       "User":  {
+                                    "id":  1
+                                },
+                       "Finisher":  {
+                                        "id":  1
+                                    },
+                       "SessionId":  1,
+                       "Ticket":  {
+                                      "id":  1
+                                  }
+                   },
+      "EmailId":  1,
+      "TicketAttachmentIds":  {
+                                  "id":  1
+                              },
+      "Session":  {
+                      "id":  1
+                  },
+      "Ticket":  {
+                     "id":  1
+                 }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

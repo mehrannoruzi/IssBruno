@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Club/FetchCustomerInfo
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Club/FetchCustomerInfo
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

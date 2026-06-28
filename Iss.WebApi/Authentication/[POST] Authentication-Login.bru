@@ -1,0 +1,51 @@
+meta {
+  name: [POST] Authentication/Login
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/Api/Authentication/Login
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+}
+
+body:json {
+  {
+      "Username":  "mo.khani",
+      "Url":  "sample-Url",
+      "CaptchaValue":  "sample-CaptchaValue",
+      "Password":  "12345678",
+      "CaptchaKey":  "sample-CaptchaKey"
+  }
+}
+
+script:post-response {
+  try {
+      const jsonData = res.getBody();
+  
+      if (jsonData?.result?.jwtToken?.token) {
+  
+          const token = jsonData.result.jwtToken.token;
+  
+          bru.setEnvVar("token", token);
+  
+          console.log("token saved to current environment");
+  
+      } else {
+          console.log("token not found");
+      }
+  
+  } catch (err) {
+      console.log("ERROR:", err);
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

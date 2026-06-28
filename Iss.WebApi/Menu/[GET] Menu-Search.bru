@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Menu/Search
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/Menu/Search
+  body: none
+  auth: inherit
+}
+
+params:query {
+  query: sample-query
+  take: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Iss v3.0",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

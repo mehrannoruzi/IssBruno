@@ -1,0 +1,24 @@
+meta {
+  name: [GET] ATS/AdvanceSearchCustomer
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/ATS/AdvanceSearchCustomer
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

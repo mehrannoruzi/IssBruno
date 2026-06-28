@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Session/HoldStateList
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/Session/HoldStateList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  holdSessionsListDto: sample-holdSessionsListDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

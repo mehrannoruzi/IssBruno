@@ -1,0 +1,25 @@
+meta {
+  name: [GET] AnswerCall/List
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/AnswerCall/List
+  body: none
+  auth: inherit
+}
+
+params:query {
+  searchDto: sample-searchDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

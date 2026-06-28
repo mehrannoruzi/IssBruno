@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Majame/FetchSocietyLogList
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Majame/FetchSocietyLogList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

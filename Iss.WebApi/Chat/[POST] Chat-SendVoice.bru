@@ -1,0 +1,24 @@
+meta {
+  name: [POST] Chat/SendVoice
+  type: http
+  seq: 9
+}
+
+post {
+  url: {{baseUrl}}/Chat/SendVoice
+  body: multipartForm
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:multipart-form {
+  dto: sample-dto
+}
+
+settings {
+  encodeUrl: true
+}

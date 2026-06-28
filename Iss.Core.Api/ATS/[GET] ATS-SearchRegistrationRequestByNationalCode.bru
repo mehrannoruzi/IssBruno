@@ -1,0 +1,24 @@
+meta {
+  name: [GET] ATS/SearchRegistrationRequestByNationalCode
+  type: http
+  seq: 30
+}
+
+get {
+  url: {{baseUrl}}/ATS/SearchRegistrationRequestByNationalCode
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

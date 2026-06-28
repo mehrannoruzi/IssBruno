@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Tag/Get
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/Tag/Get
+  body: none
+  auth: inherit
+}
+
+params:query {
+  tagType: sample-tagType
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

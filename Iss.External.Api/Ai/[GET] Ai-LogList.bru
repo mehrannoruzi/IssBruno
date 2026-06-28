@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ai/LogList
+  type: http
+  seq: 40
+}
+
+get {
+  url: {{baseUrl}}/Ai/LogList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  societyId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

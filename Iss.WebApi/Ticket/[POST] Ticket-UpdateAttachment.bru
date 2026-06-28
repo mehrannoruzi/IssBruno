@@ -1,0 +1,27 @@
+meta {
+  name: [POST] Ticket/UpdateAttachment
+  type: http
+  seq: 35
+}
+
+post {
+  url: {{baseUrl}}/Ticket/UpdateAttachment
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "ShowToCustomer":  true,
+      "TicketAttachmentId":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

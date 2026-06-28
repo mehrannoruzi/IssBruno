@@ -1,0 +1,24 @@
+meta {
+  name: [GET] SystemRequestItem/Find
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/SystemRequestItem/Find
+  body: none
+  auth: inherit
+}
+
+params:query {
+  systemRequestItemId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

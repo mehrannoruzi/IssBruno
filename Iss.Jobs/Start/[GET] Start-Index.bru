@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Start/Index
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Start/Index
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

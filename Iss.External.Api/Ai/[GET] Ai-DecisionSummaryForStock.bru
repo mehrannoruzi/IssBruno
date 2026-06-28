@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ai/DecisionSummaryForStock
+  type: http
+  seq: 22
+}
+
+get {
+  url: {{baseUrl}}/Ai/DecisionSummaryForStock
+  body: none
+  auth: inherit
+}
+
+params:query {
+  getDecisionSummaryRequestDto: sample-getDecisionSummaryRequestDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

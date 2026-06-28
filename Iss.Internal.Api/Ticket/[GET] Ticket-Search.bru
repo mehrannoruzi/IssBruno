@@ -1,0 +1,26 @@
+meta {
+  name: [GET] Ticket/Search
+  type: http
+  seq: 20
+}
+
+get {
+  url: {{baseUrl}}/Ticket/Search
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ticketId: sample-ticketId
+  ccmsCode: 1
+  pageSize: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

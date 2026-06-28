@@ -1,0 +1,37 @@
+meta {
+  name: [POST] Chat/Register
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/Chat/Register
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "externalServiceModel":  {
+                                   "ExpireTokenTime":  "2026-05-12T10:00:00Z",
+                                   "ExternalServiceId":  1,
+                                   "Name":  "sample-Name",
+                                   "TicketUrl":  "sample-TicketUrl",
+                                   "IsActive":  true,
+                                   "SessionCloseDayCount":  1
+                               },
+      "registerDto":  {
+                          "CcmsCode":  1,
+                          "NationalCode":  "0012345678"
+                      }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

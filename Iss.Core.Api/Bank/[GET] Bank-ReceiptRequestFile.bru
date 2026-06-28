@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Bank/ReceiptRequestFile
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/Bank/ReceiptRequestFile
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

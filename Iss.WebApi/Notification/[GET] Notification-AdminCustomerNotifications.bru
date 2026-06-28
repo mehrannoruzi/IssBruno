@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Notification/AdminCustomerNotifications
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Notification/AdminCustomerNotifications
+  body: none
+  auth: inherit
+}
+
+params:query {
+  mobileNumber: 09120000000
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

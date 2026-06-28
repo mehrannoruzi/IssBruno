@@ -1,0 +1,24 @@
+meta {
+  name: [GET] ATS/FetchBlockList
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/ATS/FetchBlockList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

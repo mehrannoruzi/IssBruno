@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Notification/StatusHistory
+  type: http
+  seq: 14
+}
+
+get {
+  url: {{baseUrl}}/Notification/StatusHistory
+  body: none
+  auth: inherit
+}
+
+params:query {
+  messageId: 1001
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

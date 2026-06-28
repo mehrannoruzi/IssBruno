@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Notification/SentHistory
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/Notification/SentHistory
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ensSentHistoryDto: sample-ensSentHistoryDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

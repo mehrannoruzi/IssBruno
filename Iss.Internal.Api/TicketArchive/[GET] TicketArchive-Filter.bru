@@ -1,0 +1,30 @@
+meta {
+  name: [GET] TicketArchive/Filter
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/v{version:apiVersion}/TicketArchive/Filter
+  body: none
+  auth: inherit
+}
+
+params:query {
+  externalServiceModel: sample-externalServiceModel
+  customerTicketListDto: sample-customerTicketListDto
+  pagingParameter: sample-pagingParameter
+}
+
+params:path {
+  version:apiVersion: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

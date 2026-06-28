@@ -1,0 +1,26 @@
+meta {
+  name: [POST] Ticket/Transfer
+  type: http
+  seq: 33
+}
+
+post {
+  url: {{baseUrl}}/Ticket/Transfer
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

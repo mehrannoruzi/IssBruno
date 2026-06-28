@@ -1,0 +1,29 @@
+meta {
+  name: [GET] Portfo/Assets
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Portfo/Assets
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  ccmsCode: 1
+  hideZeroAsset: True
+  fromDate: sample-fromDate
+  toDate: sample-toDate
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

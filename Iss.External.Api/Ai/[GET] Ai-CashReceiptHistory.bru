@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ai/CashReceiptHistory
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/Ai/CashReceiptHistory
+  body: none
+  auth: inherit
+}
+
+params:query {
+  requestId: 1
+  ccmsCode: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

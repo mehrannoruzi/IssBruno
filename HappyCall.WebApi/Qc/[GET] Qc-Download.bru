@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Qc/Download
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/Qc/Download
+  body: none
+  auth: inherit
+}
+
+params:query {
+  qcSearchDto: sample-qcSearchDto
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,29 @@
+meta {
+  name: [POST] SessionActivity/Add
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/SessionActivity/Add
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "Session":  {
+                      "id":  1
+                  },
+      "SessionActivityId":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

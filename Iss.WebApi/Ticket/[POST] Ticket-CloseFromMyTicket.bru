@@ -1,0 +1,30 @@
+meta {
+  name: [POST] Ticket/CloseFromMyTicket
+  type: http
+  seq: 9
+}
+
+post {
+  url: {{baseUrl}}/Ticket/CloseFromMyTicket
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "FinalAnswer":  "sample-FinalAnswer",
+      "TicketId":  1,
+      "TicketAttachmentIds":  {
+                                  "id":  1
+                              }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

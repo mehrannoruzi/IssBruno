@@ -1,0 +1,28 @@
+meta {
+  name: [GET] AnswerCall/Filter
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/AnswerCall/Filter
+  body: none
+  auth: inherit
+}
+
+params:query {
+  callDate: sample-callDate
+  customerName: sample-customerName
+  mobileNumber: 1001
+  ringId: 1
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

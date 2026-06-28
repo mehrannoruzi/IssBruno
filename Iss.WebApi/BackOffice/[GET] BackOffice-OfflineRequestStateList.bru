@@ -1,0 +1,24 @@
+meta {
+  name: [GET] BackOffice/OfflineRequestStateList
+  type: http
+  seq: 19
+}
+
+get {
+  url: {{baseUrl}}/BackOffice/OfflineRequestStateList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  requestNumber: 1001
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

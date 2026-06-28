@@ -1,0 +1,26 @@
+meta {
+  name: [POST] Session/ForceClose
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/Session/ForceClose
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

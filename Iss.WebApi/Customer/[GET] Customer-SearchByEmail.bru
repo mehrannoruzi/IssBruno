@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Customer/SearchByEmail
+  type: http
+  seq: 10
+}
+
+get {
+  url: {{baseUrl}}/Customer/SearchByEmail
+  body: none
+  auth: inherit
+}
+
+params:query {
+  mailAddress: sample@example.com
+  sessionId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

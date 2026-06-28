@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ats/CustomerSearch
+  type: http
+  seq: 14
+}
+
+get {
+  url: {{baseUrl}}/Ats/CustomerSearch
+  body: none
+  auth: inherit
+}
+
+params:query {
+  nationalCode: 0012345678
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,28 @@
+meta {
+  name: [POST] Notification/SendSampleSms
+  type: http
+  seq: 10
+}
+
+post {
+  url: {{baseUrl}}/Notification/SendSampleSms
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "NotificationProviderId":  1,
+      "Text":  "sample-Text",
+      "MobileNumber":  1001
+  }
+}
+
+settings {
+  encodeUrl: true
+}

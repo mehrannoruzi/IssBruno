@@ -1,0 +1,31 @@
+meta {
+  name: [POST] Goftino/SendOperatorFile
+  type: http
+  seq: 13
+}
+
+post {
+  url: {{baseUrl}}/Goftino/SendOperatorFile
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "FileName":  "sample-FileName",
+      "FileBytes":  {
+                        "id":  1
+                    },
+      "GoftinoOperatorId":  "sample-GoftinoOperatorId",
+      "GoftinoChatId":  "sample-GoftinoChatId"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

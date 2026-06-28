@@ -1,0 +1,27 @@
+meta {
+  name: [POST] Ats/LogAsset
+  type: http
+  seq: 18
+}
+
+post {
+  url: {{baseUrl}}/Ats/LogAsset
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "SecurityName":  "sample-SecurityName",
+      "SessionId":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

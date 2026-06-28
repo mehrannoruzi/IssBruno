@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Notification/Procedures
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/Notification/Procedures
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ringId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

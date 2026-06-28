@@ -1,0 +1,26 @@
+meta {
+  name: [GET] Faq/Search
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/Faq/Search
+  body: none
+  auth: inherit
+}
+
+params:query {
+  userId: 11111111-1111-1111-1111-111111111111
+  searchFaqDto: sample-searchFaqDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

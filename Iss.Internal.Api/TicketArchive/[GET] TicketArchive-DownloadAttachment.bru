@@ -1,0 +1,29 @@
+meta {
+  name: [GET] TicketArchive/DownloadAttachment
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/v{version:apiVersion}/TicketArchive/DownloadAttachment
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  attachmentToken: 11111111-1111-1111-1111-111111111111
+}
+
+params:path {
+  version:apiVersion: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

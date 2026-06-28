@@ -1,0 +1,27 @@
+meta {
+  name: [POST] Ccms/SetCustomerMobileAsDefault
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/Ccms/SetCustomerMobileAsDefault
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "CcmsCode":  1,
+      "ContactCode":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

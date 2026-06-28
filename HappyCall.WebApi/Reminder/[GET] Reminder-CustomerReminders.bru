@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Reminder/CustomerReminders
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Reminder/CustomerReminders
+  body: none
+  auth: inherit
+}
+
+params:query {
+  filterDto: sample-filterDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,24 @@
+meta {
+  name: [GET] BackOffice/FullInfoByCcmsCode
+  type: http
+  seq: 12
+}
+
+get {
+  url: {{baseUrl}}/BackOffice/FullInfoByCcmsCode
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

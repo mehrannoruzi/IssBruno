@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ats/BankAccounts
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/Ats/BankAccounts
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  ccmsCode: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

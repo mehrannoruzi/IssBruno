@@ -1,0 +1,25 @@
+meta {
+  name: [POST] Comment/AddAttachment
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/internalApi/v3/Comment/AddAttachment
+  body: multipartForm
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Token: {{Token}}
+}
+
+body:multipart-form {
+  file: @file(C:\Users\m.norouzi.ASAX\Downloads\IMG_2184.HEIC)
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

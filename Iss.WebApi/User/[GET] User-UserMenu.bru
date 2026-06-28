@@ -1,0 +1,20 @@
+meta {
+  name: [GET] User/UserMenu
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/User/UserMenu
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,71 @@
+meta {
+  name: [POST] Qc/ReviewIncoming
+  type: http
+  seq: 9
+}
+
+post {
+  url: {{baseUrl}}/Qc/ReviewIncoming
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "OperatorCode":  "sample-OperatorCode",
+      "Type":  {
+                   "id":  1
+               },
+      "IsTransferred":  true,
+      "VoiceUniqueId":  "sample-VoiceUniqueId",
+      "CloseDate":  "2026-05-12T10:00:00Z",
+      "ExternalSouce":  {
+                            "ExternalServiceName":  "sample-ExternalServiceName",
+                            "IncomingSession":  {
+                                                    "id":  1
+                                                },
+                            "ExternalServiceId":  1,
+                            "IncomingSessionId":  1
+                        },
+      "CustomerDefaultPhone":  "09120000000",
+      "OperatorOrganizationName":  "sample-OperatorOrganizationName",
+      "OperatorName":  "sample-OperatorName",
+      "CallNumber":  "sample-CallNumber",
+      "CustomerName":  "sample-CustomerName",
+      "IncomingTickets":  {
+                              "id":  1
+                          },
+      "IsFrozen":  true,
+      "CustomerCcmsCode":  1,
+      "IsReviewed":  true,
+      "HandleTime":  {
+                         "IncomingSession":  {
+                                                 "id":  1
+                                             },
+                         "HandleTimeSeconds":  1,
+                         "IncomingSessionId":  1
+                     },
+      "SessionId":  1,
+      "ReviewerNameAndCode":  "sample-ReviewerNameAndCode",
+      "CustomerNationalCode":  "0012345678",
+      "WaitingTime":  {
+                          "WaitingTimeSeconds":  1,
+                          "IncomingSession":  {
+                                                  "id":  1
+                                              },
+                          "WaitingTime":  "sample-WaitingTime",
+                          "IncomingSessionId":  1
+                      },
+      "BatchEndTime":  "2026-05-12T10:00:00Z",
+      "StartDate":  "2026-05-12T10:00:00Z"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

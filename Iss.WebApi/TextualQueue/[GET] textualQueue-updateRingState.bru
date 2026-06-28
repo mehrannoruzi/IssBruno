@@ -1,0 +1,37 @@
+meta {
+  name: [GET] textualQueue/updateRingState
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/api/textualQueue/updateRingState
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+    "operatorUsername": "",
+    "operatorInRing": [
+      {
+        "externalServiceId": 1074,
+        "sessionType": 5
+      },
+      {
+        "externalServiceId": 1,
+        "sessionType": 25
+      }
+    ]
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

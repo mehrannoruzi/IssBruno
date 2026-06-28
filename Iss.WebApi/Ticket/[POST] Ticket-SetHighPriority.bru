@@ -1,0 +1,26 @@
+meta {
+  name: [POST] Ticket/SetHighPriority
+  type: http
+  seq: 29
+}
+
+post {
+  url: {{baseUrl}}/Ticket/SetHighPriority
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

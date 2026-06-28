@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Base/ExternalServices
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Base/ExternalServices
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,29 @@
+meta {
+  name: [GET] Portfo/AssetTransactionAggregate
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/Portfo/AssetTransactionAggregate
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  securityId: 1
+  sessionId: 1
+  fromDate: sample-fromDate
+  toDate: sample-toDate
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

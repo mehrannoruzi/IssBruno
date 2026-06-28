@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Question/All
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/Question/All
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ats/Balances
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/Ats/Balances
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  ccmsCode: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

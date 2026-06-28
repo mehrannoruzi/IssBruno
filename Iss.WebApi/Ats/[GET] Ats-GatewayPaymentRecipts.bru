@@ -1,0 +1,27 @@
+meta {
+  name: [GET] Ats/GatewayPaymentRecipts
+  type: http
+  seq: 17
+}
+
+get {
+  url: {{baseUrl}}/Ats/GatewayPaymentRecipts
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  fromDate: sample-fromDate
+  toDate: sample-toDate
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

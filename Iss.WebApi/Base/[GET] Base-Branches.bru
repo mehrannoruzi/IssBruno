@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Base/Branches
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/Base/Branches
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

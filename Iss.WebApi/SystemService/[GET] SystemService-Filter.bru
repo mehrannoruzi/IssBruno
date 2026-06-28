@@ -1,0 +1,25 @@
+meta {
+  name: [GET] SystemService/Filter
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/SystemService/Filter
+  body: none
+  auth: inherit
+}
+
+params:query {
+  serviceFilterDto: sample-serviceFilterDto
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

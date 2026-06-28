@@ -1,0 +1,24 @@
+meta {
+  name: [GET] CallDispatch/Fetch
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/CallDispatch/Fetch
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

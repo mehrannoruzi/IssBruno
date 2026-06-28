@@ -1,0 +1,26 @@
+meta {
+  name: [GET] Customer/ListRings
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/Customer/ListRings
+  body: none
+  auth: inherit
+}
+
+params:query {
+  mobileNumber: 1001
+  haveAnswerCalls: True
+  CanRegisterLeed: True
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

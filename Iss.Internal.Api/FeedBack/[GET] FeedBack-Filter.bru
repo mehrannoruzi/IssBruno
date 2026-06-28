@@ -1,0 +1,26 @@
+meta {
+  name: [GET] FeedBack/Filter
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/FeedBack/Filter
+  body: none
+  auth: inherit
+}
+
+params:query {
+  externalServiceModel: sample-externalServiceModel
+  filterFeedback: sample-filterFeedback
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

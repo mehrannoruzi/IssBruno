@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Asoodeh/VerifyRegisterInMorvarid
+  type: http
+  seq: 8
+}
+
+get {
+  url: {{baseUrl}}/Asoodeh/VerifyRegisterInMorvarid
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

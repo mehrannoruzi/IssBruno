@@ -1,0 +1,26 @@
+meta {
+  name: [GET] ExternalServiceManagement/List
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/ExternalServiceManagement/List
+  body: none
+  auth: inherit
+}
+
+params:query {
+  isActive: True
+  name: sample-name
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

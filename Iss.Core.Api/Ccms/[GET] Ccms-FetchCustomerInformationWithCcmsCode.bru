@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ccms/FetchCustomerInformationWithCcmsCode
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Ccms/FetchCustomerInformationWithCcmsCode
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

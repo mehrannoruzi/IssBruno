@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Authentication/GenerateCaptcha
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Authentication/GenerateCaptcha
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

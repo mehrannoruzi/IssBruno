@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ava/InquiryCustomer
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/Ava/InquiryCustomer
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

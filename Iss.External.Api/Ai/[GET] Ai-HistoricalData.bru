@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ai/HistoricalData
+  type: http
+  seq: 34
+}
+
+get {
+  url: {{baseUrl}}/Ai/HistoricalData
+  body: none
+  auth: inherit
+}
+
+params:query {
+  bankAccountHistoryId: 1001
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

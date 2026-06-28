@@ -1,0 +1,24 @@
+meta {
+  name: [GET] CallTiming/NextWeekInformation
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/CallTiming/NextWeekInformation
+  body: none
+  auth: inherit
+}
+
+params:query {
+  fromDate: sample-fromDate
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

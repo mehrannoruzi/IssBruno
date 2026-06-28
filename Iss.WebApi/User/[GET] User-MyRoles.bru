@@ -1,0 +1,20 @@
+meta {
+  name: [GET] User/MyRoles
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/User/MyRoles
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ai/FollowUpHistories
+  type: http
+  seq: 30
+}
+
+get {
+  url: {{baseUrl}}/Ai/FollowUpHistories
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  followUpTaskId: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

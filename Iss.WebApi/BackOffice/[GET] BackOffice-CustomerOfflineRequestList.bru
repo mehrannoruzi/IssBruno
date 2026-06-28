@@ -1,0 +1,24 @@
+meta {
+  name: [GET] BackOffice/CustomerOfflineRequestList
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/BackOffice/CustomerOfflineRequestList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  model: sample-model
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

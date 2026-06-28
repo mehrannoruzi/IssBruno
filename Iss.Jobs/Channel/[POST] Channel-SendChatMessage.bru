@@ -1,0 +1,29 @@
+meta {
+  name: [POST] Channel/SendChatMessage
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/Channel/SendChatMessage
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "UserId":  "11111111-1111-1111-1111-111111111111",
+      "Item":  {
+                   "id":  1
+               }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

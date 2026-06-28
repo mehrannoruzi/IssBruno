@@ -1,0 +1,27 @@
+meta {
+  name: [POST] MenuInRole/ChangeDefaultMenu
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/MenuInRole/ChangeDefaultMenu
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "RoleId":  1,
+      "MenuId":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

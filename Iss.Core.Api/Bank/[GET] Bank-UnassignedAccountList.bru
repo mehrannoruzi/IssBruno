@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Bank/UnassignedAccountList
+  type: http
+  seq: 16
+}
+
+get {
+  url: {{baseUrl}}/Bank/UnassignedAccountList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

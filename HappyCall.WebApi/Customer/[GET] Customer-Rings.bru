@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Customer/Rings
+  type: http
+  seq: 8
+}
+
+get {
+  url: {{baseUrl}}/Customer/Rings
+  body: none
+  auth: inherit
+}
+
+params:query {
+  mobileNumber: 1001
+  canRegisterLeed: True
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

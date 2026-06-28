@@ -1,0 +1,53 @@
+meta {
+  name: [POST] Alert/Update
+  type: http
+  seq: 9
+}
+
+post {
+  url: {{baseUrl}}/Alert/Update
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "SentDateMi":  "2026-05-12T10:00:00Z",
+      "Type":  {
+                   "id":  1
+               },
+      "Priority":  {
+                       "id":  1
+                   },
+      "Subject":  "sample-Subject",
+      "InsertDateSh":  "sample-InsertDateSh",
+      "Tags":  "sample-Tags",
+      "SentDateSh":  "sample-SentDateSh",
+      "IsRead":  true,
+      "IsMandatoryRead":  true,
+      "Text":  "sample-Text",
+      "ExpireTime":  "2026-05-12T10:00:00Z",
+      "InsertDateMi":  "2026-05-12T10:00:00Z",
+      "IsImmediateSend":  true,
+      "ReleaseLevel":  {
+                           "id":  1
+                       },
+      "ReadDate":  "sample-ReadDate",
+      "ReadTime":  {
+                       "id":  1
+                   },
+      "AlertId":  1,
+      "IsSuccess":  true,
+      "IsSent":  true,
+      "AlertStateId":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

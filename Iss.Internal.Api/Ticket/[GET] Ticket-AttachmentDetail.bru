@@ -1,0 +1,26 @@
+meta {
+  name: [GET] Ticket/AttachmentDetail
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/Ticket/AttachmentDetail
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  ticketId: sample-ticketId
+  attachmentToken: 11111111-1111-1111-1111-111111111111
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

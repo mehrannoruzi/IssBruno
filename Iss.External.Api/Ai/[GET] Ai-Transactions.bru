@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Ai/Transactions
+  type: http
+  seq: 58
+}
+
+get {
+  url: {{baseUrl}}/Ai/Transactions
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+  getTransactionsModel: sample-getTransactionsModel
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

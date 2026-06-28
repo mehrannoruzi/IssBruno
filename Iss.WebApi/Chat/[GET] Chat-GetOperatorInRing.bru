@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Chat/GetOperatorInRing
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/Chat/GetOperatorInRing
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

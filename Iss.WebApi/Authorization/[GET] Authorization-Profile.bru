@@ -1,0 +1,20 @@
+meta {
+  name: [GET] Authorization/Profile
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/Authorization/~/profile
+  body: none
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

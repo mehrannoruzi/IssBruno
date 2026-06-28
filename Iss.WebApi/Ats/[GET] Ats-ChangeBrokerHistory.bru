@@ -1,0 +1,27 @@
+meta {
+  name: [GET] Ats/ChangeBrokerHistory
+  type: http
+  seq: 12
+}
+
+get {
+  url: {{baseUrl}}/Ats/ChangeBrokerHistory
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  ccmsCode: 1
+  recordId: 1
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

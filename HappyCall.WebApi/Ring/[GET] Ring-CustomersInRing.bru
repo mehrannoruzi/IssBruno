@@ -1,0 +1,27 @@
+meta {
+  name: [GET] Ring/CustomersInRing
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/Ring/CustomersInRing
+  body: none
+  auth: inherit
+}
+
+params:query {
+  organizationId: 1
+  ringId: 1
+  tryCount: 1
+  pagingParameter: sample-pagingParameter
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

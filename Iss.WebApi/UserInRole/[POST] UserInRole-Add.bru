@@ -1,0 +1,26 @@
+meta {
+  name: [POST] UserInRole/Add
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/UserInRole/Add
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

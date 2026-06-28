@@ -1,0 +1,32 @@
+meta {
+  name: [POST] Report/Create
+  type: http
+  seq: 1
+}
+
+post {
+  url: https://localhost:44700/Report/Create
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+    "name": "تست",
+    "organizationId": 1,
+    "ringId": 0,
+    "fromDateSh": "1405/02/01",
+    "toDateSh": "1405/03/12",
+    "reportType": 2
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

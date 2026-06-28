@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ai/FollowUpList
+  type: http
+  seq: 31
+}
+
+get {
+  url: {{baseUrl}}/Ai/FollowUpList
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ccmsCode: 1
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

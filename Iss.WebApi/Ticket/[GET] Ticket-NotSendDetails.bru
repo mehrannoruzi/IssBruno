@@ -1,0 +1,24 @@
+meta {
+  name: [GET] Ticket/NotSendDetails
+  type: http
+  seq: 21
+}
+
+get {
+  url: {{baseUrl}}/Ticket/NotSendDetails
+  body: none
+  auth: inherit
+}
+
+params:query {
+  date: sample-date
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

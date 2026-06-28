@@ -1,0 +1,27 @@
+meta {
+  name: [POST] Chat/SetTyping
+  type: http
+  seq: 10
+}
+
+post {
+  url: {{baseUrl}}/Chat/SetTyping
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "ProviderChatId":  "sample-ProviderChatId",
+      "IsTyping":  true
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,36 @@
+meta {
+  name: [GET] Tag/Update
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/Tag/Update
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "Type":  {
+                   "id":  1
+               },
+      "Color":  "sample-Color",
+      "CustomerTags":  {
+                           "id":  1
+                       },
+      "Text":  "sample-Text",
+      "InsertDateMi":  "2026-05-12T10:00:00Z",
+      "TagId":  1,
+      "InsertDateSh":  "sample-InsertDateSh"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

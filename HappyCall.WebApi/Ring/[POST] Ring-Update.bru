@@ -1,0 +1,26 @@
+meta {
+  name: [POST] Ring/Update
+  type: http
+  seq: 17
+}
+
+post {
+  url: {{baseUrl}}/Ring/Update
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "id":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

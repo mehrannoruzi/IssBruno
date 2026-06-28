@@ -1,0 +1,25 @@
+meta {
+  name: [GET] Goftino/CustomerRecentChats
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/Goftino/CustomerRecentChats
+  body: none
+  auth: inherit
+}
+
+params:query {
+  chatId: sample-chatId
+  userId: sample-userId
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

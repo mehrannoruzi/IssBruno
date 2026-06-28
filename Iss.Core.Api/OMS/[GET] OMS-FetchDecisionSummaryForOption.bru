@@ -1,0 +1,24 @@
+meta {
+  name: [GET] OMS/FetchDecisionSummaryForOption
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/OMS/FetchDecisionSummaryForOption
+  body: none
+  auth: inherit
+}
+
+params:query {
+  request: sample-request
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

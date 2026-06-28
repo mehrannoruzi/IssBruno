@@ -1,0 +1,21 @@
+meta {
+  name: [GET] textualQueue/lastOperatorState
+  type: http
+  seq: 2
+}
+
+get {
+  url: https://localhost:44369/api/textualQueue/lastOperatorState
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

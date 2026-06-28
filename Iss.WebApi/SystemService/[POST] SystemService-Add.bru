@@ -1,0 +1,42 @@
+meta {
+  name: [POST] SystemService/Add
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/SystemService/Add
+  body: json
+  auth: inherit
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+      "ManageEngineId":  1,
+      "Tickets":  {
+                      "id":  1
+                  },
+      "SystemRequests":  {
+                             "id":  1
+                         },
+      "Faqs":  {
+                   "id":  1
+               },
+      "SurveyPriority":  1,
+      "SurveyLink":  "sample-SurveyLink",
+      "IsSelected":  true,
+      "SystemServiceId":  1,
+      "IsActive":  true,
+      "Title":  "sample-Title",
+      "Priority":  1
+  }
+}
+
+settings {
+  encodeUrl: true
+}

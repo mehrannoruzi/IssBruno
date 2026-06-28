@@ -1,0 +1,28 @@
+meta {
+  name: [GET] Ats/PaymentRequests
+  type: http
+  seq: 20
+}
+
+get {
+  url: {{baseUrl}}/Ats/PaymentRequests
+  body: none
+  auth: inherit
+}
+
+params:query {
+  sessionId: 1
+  ccmsCode: 1
+  dateType: sample-dateType
+  fromDate: sample-fromDate
+  toDate: sample-toDate
+}
+
+headers {
+  Accept: application/json
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+}
